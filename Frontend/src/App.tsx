@@ -11909,130 +11909,1789 @@ function SettingsView({
 
 export const HOME_CARDIO_PROTOCOL = {
     totalMinutes: 30,
-    estimatedKcalBurn: 210,
+    estimatedKcalBurn: 235,
     phases: [
         {
             id: 'phase-1',
-            title: 'Phase 1: Thoracic & Shoulder Frame Opener',
+            title: 'Phase 1: Broad-Frame & Posture Opener',
             durationMin: 5,
-            focus: 'Posture, Ribcage Expansion & Scapular Mobility',
+            focus: 'Wide Shoulders, Ribcage Expansion & T-Spine Mobility',
             drills: [
                 {
                     id: 'hc-1',
-                    name: 'High-Knee March + Overhead Arm Swings',
+                    diagramKey: 'overhead-march',
+                    name: 'High-Knee March + Overhead Lat Swings',
                     durationSec: 120,
                     repsLabel: '2 min continuous',
-                    target: 'Warm-up & Heart Rate',
-                    cue: 'Chest tall, core braced, swing arms full range overhead to open lats.'
+                    target: 'Warm-Up, Lats & Heart Rate',
+                    cue: 'Chest tall, core braced, swing arms full range overhead to open lats.',
+                    steps: [
+                        'Seedhe khade hon, chest up aur pet halka tight rakhein.',
+                        'Alternating knees ko smoothly hip level (90°) tak march karein (soft landing, no harsh stomp).',
+                        'Har step ke saath dono straight arms ko hips se poora overhead swing karein taaki lats aur shoulders open hon.'
+                    ],
+                    breathing: {
+                        pattern: 'Arms upar jaate waqt Inhale • Neeche aate waqt Exhale',
+                        inhale: 'Arms overhead swing hote waqt naak se deep saas lein — ribcage aur lats expand honge.',
+                        exhale: 'Arms neeche aate waqt muh se smoothly saas chodein (2 steps in, 2 steps out).'
+                    },
+                    feelRight: 'Poore upper back, lats aur shoulders mein warm blood flow aur steady heartbeat feel hogi.',
+                    mistake: 'Arms upar le jaate waqt lower back ko zyada peeche arch mat karein.'
                 },
                 {
                     id: 'hc-2',
-                    name: 'Wall Scapular Slides (No-Equipment Wall Angel)',
+                    diagramKey: 'wall-slide',
+                    name: 'Wall Scapular Slides (Wall Angels)',
                     durationSec: 90,
-                    repsLabel: '15 slow reps',
-                    target: 'Lower Traps & Posture',
-                    cue: 'Back and wrists near wall, slide elbows down into back pockets for wider frame.'
+                    repsLabel: '2 sets × 12 slow reps',
+                    target: 'Lower Traps & Broad Frame',
+                    cue: 'Back and wrists near wall, slide elbows down into back pockets for wider frame.',
+                    steps: [
+                        'Peeth, sir aur lower back deewar se chipka kar khade hon (pair deewar se 6 inch aage).',
+                        'Dono elbows aur wrists ko W-shape (90°) mein deewar se touch karke rakhein.',
+                        'Deewar se wrists chhode bina haath dheere upar Y-shape mein slide karein, 1s rukein, phir elbows back pockets ki taraf neeche layein.'
+                    ],
+                    breathing: {
+                        pattern: 'Upar Y-slide par Exhale • Neeche W-pull par Inhale',
+                        inhale: 'Neeche W-position mein naak se deep saas lein — chest wide khulegi.',
+                        exhale: 'Haath upar Y-shape mein slide karte waqt muh se 3–4 sec slow saas chodein aur ribs flat rakhein.'
+                    },
+                    feelRight: 'Shoulder blades ke beech aur neeche (lower traps) mein clean postural tightening feel hogi.',
+                    mistake: 'Haath upar le jaate waqt kamar deewar se uthne mat dein.'
                 },
                 {
                     id: 'hc-3',
+                    diagramKey: 'thoracic-reach',
                     name: 'World’s Greatest Stretch + Thoracic Reach',
                     durationSec: 90,
-                    repsLabel: '6 reps / side',
-                    target: 'T-Spine & Hips',
-                    cue: 'Deep lunge, rotate upper back and reach hand to ceiling, follow with eyes.'
+                    repsLabel: '6 slow reps / side',
+                    target: 'Chest Opener & Upper Spine',
+                    cue: 'Deep lunge, rotate upper back and reach hand to ceiling, follow with eyes.',
+                    steps: [
+                        'Long forward lunge mein aayein — front knee 90° aur peeche wala pair seedha rakhein.',
+                        'Opposite haath floor par tikayein aur front leg ke side wale haath ko neeche ankle ke paas layein.',
+                        'Ab upper back ko rotate karke us haath ko seedha chhat (ceiling) ki taraf open karein aur aankhon se haath dekhein.'
+                    ],
+                    breathing: {
+                        pattern: 'Floor reach par Inhale • Ceiling open twist par Full Exhale',
+                        inhale: 'Neeche start position mein naak se saas bharo.',
+                        exhale: 'Jaise hi haath chhat ki taraf rotate karke open karo, muh se poori saas chodo — chest 20% zyada khulegi.'
+                    },
+                    feelRight: 'Upper back twist, front chest expansion aur back hip mein deep relieving stretch feel hoga.',
+                    mistake: 'Jaldi-jaldi twist mat karein — top par 1–2 second ruk kar chest poori open karein.'
                 }
             ]
         },
         {
             id: 'phase-2',
-            title: 'Phase 2: V-Taper Athletic Calisthenics Circuit',
-            durationMin: 15,
-            focus: '3 Rounds • Delt Cap Endurance, Serratus & Conditioning',
+            title: 'Phase 2: Broad Shoulders, Back & Cardio Circuit',
+            durationMin: 14,
+            focus: 'Delt Cap Width, Serratus, Rear Delts & Fat-Burn Engine',
             drills: [
                 {
                     id: 'hc-4',
-                    name: 'Incline / Pike Push-Up + Shoulder Tap Combo',
+                    diagramKey: 'pike-pushup',
+                    name: 'Pike Push-Up + Shoulder Tap Combo',
                     durationSec: 180,
                     repsLabel: '3 sets × 45s work / 15s rest',
                     target: 'Side/Front Delts & Serratus',
-                    cue: 'Hips high in V-position, push floor away hard at top to protract serratus, tap each shoulder.'
+                    cue: 'Hips high in V-position, lower crown of head forward, press hard & tap each shoulder.',
+                    steps: [
+                        'Hands-and-feet par inverted V (Pike) shape banayein — hips upar aur arms straight.',
+                        'Elbows ko thoda peeche/45° bend karke sir ko haathon ke aage triangle point par neeche layein.',
+                        'Floor ko hard push karke top par aayein, serratus lock karein, aur bina hips hilaye Left-Right shoulder tap karein.'
+                    ],
+                    breathing: {
+                        pattern: 'Neeche dip par Inhale • Upar press par Exhale',
+                        inhale: 'Head floor ki taraf controlled neeche laate waqt naak se saas lein.',
+                        exhale: 'Floor ko upar push karte waqt muh se strong saas chodein; taps ke time core tight rakhein.'
+                    },
+                    feelRight: 'Shoulders (front + side delt caps) aur upper chest mein solid gym-jaisa overhead press pump aayega.',
+                    mistake: 'Elbows ko bilkul 90° bahar flare mat karein aur neck ko jhatka mat dein.'
                 },
                 {
                     id: 'hc-5',
-                    name: 'Prisoner Squat to Tiplock Calf Raise',
+                    diagramKey: 'shadowbox-sprawl',
+                    name: 'Shadowboxing + Fast Sprawl Conditioning',
                     durationSec: 180,
                     repsLabel: '3 sets × 45s work / 15s rest',
-                    target: 'Leg Drive & Upper Back Posture',
-                    cue: 'Hands behind head, elbows pulled wide back (opens chest), squat deep and rise onto big toes.'
+                    target: 'VO2 Max, Fat Burn & Delt Stamina',
+                    cue: 'Crisp 1-2 punches at eye level, drop into a fast high-plank sprawl every 6 punches.',
+                    steps: [
+                        'High guard (haath chin level) ke saath 6 tez sharp Jab–Cross (1-2) punches maarein.',
+                        '6th punch ke turant baad haath floor par rakh kar pairo ko high-plank (sprawl) mein kick back karein (chest floor touch nahi karni).',
+                        'Turant pair aage laakar boxing stance mein pop-up hon aur agla 6-punch combo start karein.'
+                    ],
+                    breathing: {
+                        pattern: 'Har punch par sharp "SHH!" Exhale • Pop-up par quick Inhale',
+                        inhale: 'Guard reset ya sprawl se khade hote waqt naak se quick saas lein.',
+                        exhale: 'Har punch par sharp "tss / shh" aur sprawl land karte waqt halka exhale karke core brace rakhein.'
+                    },
+                    feelRight: 'High fat-burning heart rate, intense shoulder endurance aur athletic sweat feel hoga.',
+                    mistake: 'Sprawl mein kamar neeche sag mat hone dein — straight plank line mein land karein.'
                 },
                 {
                     id: 'hc-6',
-                    name: 'Cross-Body Slow Mountain Climbers',
-                    durationSec: 180,
-                    repsLabel: '3 sets × 40s work / 20s rest',
-                    target: 'Obliques & Serratus Lines',
-                    cue: 'Drive knee toward opposite elbow with 1s squeeze, keep hips low and shoulders stacked.'
-                },
-                {
-                    id: 'hc-7',
-                    name: 'Shadow Boxing + Sprawl Conditioning',
-                    durationSec: 180,
-                    repsLabel: '3 sets × 45s work / 15s rest',
-                    target: 'VO2 Max & Shoulder Stamina',
-                    cue: 'Crisp 1-2 punches at eye level, drop into a fast plank sprawl every 6 punches.'
-                },
-                {
-                    id: 'hc-8',
+                    diagramKey: 'prone-ytw',
                     name: 'Prone Y-T-W Isometric Back Flies (Floor)',
                     durationSec: 180,
                     repsLabel: '3 sets × 45s work / 15s rest',
-                    target: 'Rear Delts & Mid-Back',
-                    cue: 'Lie face down on mat/towel, lift chest slightly, sweep thumbs up in Y-T-W shapes.'
+                    target: 'Rear Delts & Upper-Back Width',
+                    cue: 'Lie face down on mat, lift chest slightly, hold Y → T → W shapes with thumbs up.',
+                    steps: [
+                        'Mat par pet ke bal let jayein, chest ko floor se sirf 2 inch upar uthayein aur aankhein neeche mat par rakhein.',
+                        'Thumbs chhat ki taraf rakh kar arms ko overhead diagonal (Y) mein uthayein — 2s hold.',
+                        'Arms side mein (T) layein — 2s hold, phir elbows ribs ke paas kheench kar (W) mein upper back hard squeeze karein — 2s hold.'
+                    ],
+                    breathing: {
+                        pattern: 'Hold / Squeeze par Exhale • Shape shift par Inhale',
+                        inhale: 'Y se T ya T se W shift karte waqt naak se smooth saas lein.',
+                        exhale: 'Har shape (Y, T, W) mein shoulder blades peeche squeeze karte waqt muh se saas chodein.'
+                    },
+                    feelRight: 'Rear delts aur upper/mid back mein deep 3D sculpting burn — yeh side se broad look deta hai.',
+                    mistake: 'Gardan upar mat uthayein (chin tucked rakhein) aur lower back ko zyada arch mat karein.'
+                },
+                {
+                    id: 'hc-7',
+                    diagramKey: 'serratus-pushup',
+                    name: 'Wide-to-Serratus Push-Up Plus',
+                    durationSec: 150,
+                    repsLabel: '3 sets × 10–14 strict reps',
+                    target: 'Outer Chest Width & Serratus Lines',
+                    cue: 'Controlled push-up down, press up and add an extra upper-back round at the top.',
+                    steps: [
+                        'Hands shoulder-width se thode wide rakh kar solid high-plank mein aayein (glutes & abs tight).',
+                        '2 second mein chest ko floor ke paas controlled neeche layein (elbows ~45° angle).',
+                        'Upar push karke elbows lock karein aur aakhri 2 inch floor ko aur door push karke upper back round (Plus) karein.'
+                    ],
+                    breathing: {
+                        pattern: 'Neeche jaate waqt Inhale • Upar push + Plus par Full Exhale',
+                        inhale: 'Chest neeche laate waqt naak se deep saas lein.',
+                        exhale: 'Upar push karke serratus protract karte waqt muh se poori saas chodein.'
+                    },
+                    feelRight: 'Outer chest pump aur armpits ke neeche side ribs (serratus fingers) mein sharp contraction feel hogi.',
+                    mistake: 'Hips neeche mat latkaye aur top ka "Plus" (extra scapular push) skip mat karein.'
+                },
+                {
+                    id: 'hc-8',
+                    diagramKey: 'cross-climber',
+                    name: 'Slow Squeeze Cross-Body Climbers',
+                    durationSec: 150,
+                    repsLabel: '3 sets × 40s work / 10s rest',
+                    target: 'Serratus, Waist V-Cut & Core',
+                    cue: 'Drive knee slowly toward opposite elbow with a 1s ab squeeze — keep hips low.',
+                    steps: [
+                        'High-plank mein aayein, shoulders bilkul wrists ke upar stacked aur hips flat.',
+                        'Right ghutne ko dheere se Left elbow ki taraf laakar 1 second abs hard crunch/squeeze karein.',
+                        'Smoothly wapas plank mein rakh kar Left knee ko Right elbow ki taraf layein (fast bounce nahi, slow control).'
+                    ],
+                    breathing: {
+                        pattern: 'Knee drive + squeeze par Exhale • Pair wapas par Inhale',
+                        inhale: 'Pair wapas high-plank mein jaate waqt naak se saas lein.',
+                        exhale: 'Ghutna opposite elbow ki taraf kheench kar 1s squeeze karte waqt muh se sharp saas chodein.'
+                    },
+                    feelRight: 'Side abs, lower abs aur serratus lines mein clean tightening — bina waist moti kiye.',
+                    mistake: 'Hips ko upar tent mat banao aur jaldi-jaldi momentum se mat bhago.'
                 }
             ]
         },
         {
             id: 'phase-3',
-            title: 'Phase 3: Waist-Cincher & Stomach Vacuum Block',
-            durationMin: 7,
-            focus: 'Transverse Abdominis Control (Shrinks Waist Measurement)',
+            title: 'Phase 3: 6-Pack Abs & Tiny-Waist Vacuum Block',
+            durationMin: 8,
+            focus: 'Upper/Lower Abs Definition + Inner Waist Cincher',
             drills: [
                 {
                     id: 'hc-9',
-                    name: 'Standing / Quadruped Stomach Vacuums',
-                    durationSec: 240,
-                    repsLabel: '6 sets × 20s hold / 20s rest',
-                    target: 'Inner Waist Belt (TVA)',
-                    cue: 'Exhale all air, pull navel hard toward spine and up under ribs. #1 drill for 1.45x V-taper.'
+                    diagramKey: 'hollow-body',
+                    name: 'Hollow-Body Hold (6-Pack Sculptor)',
+                    durationSec: 150,
+                    repsLabel: '3 sets × 35s hold / 15s rest',
+                    target: 'Full 6-Pack (Rectus Abdominis)',
+                    cue: 'Lower back glued flat to floor, shoulder blades lifted, ribs tucked down.',
+                    steps: [
+                        'Peeth ke bal let jayein aur lower back ko floor mein 100% chipka dein (zero gap).',
+                        'Shoulder blades floor se 2–3 inch upar uthayein, arms overhead (ya sides par for easier level) rakhein.',
+                        'Dono legs seedhe karke floor se 6–12 inch upar hover karein (agar back uthe toh ghutne halke bend kar lein).'
+                    ],
+                    breathing: {
+                        pattern: 'Short tight nasal Inhale • Slow hissing "SSS" Exhale',
+                        inhale: 'Abs tight rakhte hue naak se chhoti steady saas lein (saas bilkul rokni nahi hai).',
+                        exhale: 'Muh se "ssss" karke 4 sec slow saas chodein — har exhale par ribs neeche aur abs aur hard honge.'
+                    },
+                    feelRight: 'Upar se neeche poore 6-pack abs mein intense shaking burn — zero lower back pain.',
+                    mistake: 'Agar lower back floor se uth rahi hai toh legs thoda upar (45°) utha lein.'
                 },
                 {
                     id: 'hc-10',
-                    name: 'Hollow-Body Hold / Dead Bug Control',
+                    diagramKey: 'reverse-crunch',
+                    name: 'Slow Pelvic-Curl Reverse Crunches',
+                    durationSec: 150,
+                    repsLabel: '3 sets × 12–15 slow reps',
+                    target: 'Lower Abs & V-Line',
+                    cue: 'Curl tailbone & hips off floor toward ribs using lower abs — lower down in 3 seconds.',
+                    steps: [
+                        'Peeth ke bal let kar dono haath side mein mat par rakh lein aur ghutne 90° bend karke upar uthayein.',
+                        'Pair jhatke bina, sirf lower abs squeeze karke tailbone aur hips ko mat se 2–3 inch upar ribs ki taraf curl karein.',
+                        'Top par 1 second ruk kar 3 second mein bilkul slow wapas neeche layein (heels mat par patakni nahi hain).'
+                    ],
+                    breathing: {
+                        pattern: 'Hips upar curl par Full Exhale • Slow neeche par Inhale',
+                        inhale: 'Hips aur legs ko 3 second mein controlled neeche laate waqt naak se saas lein.',
+                        exhale: 'Tailbone floor se upar curl karke lower abs squeeze karte waqt muh se poori saas chodein.'
+                    },
+                    feelRight: 'Nabhi ke neeche (lower abs) mein deep targeted contraction — legs swing karne ki zaroorat nahi.',
+                    mistake: 'Legs ko momentum se jhatak kar upar mat fekein aur gardan ko mat se mat kheechein.'
+                },
+                {
+                    id: 'hc-11',
+                    diagramKey: 'stomach-vacuum',
+                    name: 'Quadruped / Standing Stomach Vacuums',
                     durationSec: 180,
-                    repsLabel: '3 sets × 40s work / 20s rest',
-                    target: 'Flat Lower Abs',
-                    cue: 'Lower back glued flat to floor, ribs tucked down, zero arch in lumbar spine.'
+                    repsLabel: '5 sets × 20s empty hold / 16s rest',
+                    target: 'Inner Waist Belt (TVA Cincher)',
+                    cue: 'Exhale 100% air, pull navel hard toward spine and up under ribs. #1 drill for tiny waist.',
+                    steps: [
+                        '4-point ghutno-haath par aayein (ya khade hokar ghutno par haath tikayein), spine neutral rakhein.',
+                        'Naak se deep saas lein, phir muh se 100% hawa bahar nikal kar lungs poori tarah khaali kar dein.',
+                        'Ab bina saas liye nabhi (navel) ko peeth ki haddi ki taraf andar aur upar kheench kar 20 second hold karein.'
+                    ],
+                    breathing: {
+                        pattern: 'Deep Inhale → 100% Exhale → Hold Empty 20s → Slow Release',
+                        inhale: 'Start se pehle full saas lein; 20s baad pehle pet dheela chodein phir dheere naak se saas lein.',
+                        exhale: 'Poori hawa muh se bahar nikalne ke baad hi pet andar kheenchein — bhari saas mein vacuum nahi hota.'
+                    },
+                    feelRight: 'Pet ke andar ek natural tight belt (corset) jaisa pull feel hoga — roz karne se waist visibly slimmer dikhti hai.',
+                    mistake: 'Khane ke turant baad (bhari pet) mat karein aur back ko cat-pose ki tarah round mat karein.'
                 }
             ]
         },
         {
             id: 'phase-4',
-            title: 'Phase 4: Nasal Recovery & Lat Decompression',
+            title: 'Phase 4: Lat Decompression & Recovery',
             durationMin: 3,
-            focus: 'Cortisol Drop & Fascia Stretch',
+            focus: 'Lat Width Stretch + Cortisol Drop',
             drills: [
                 {
-                    id: 'hc-11',
+                    id: 'hc-12',
+                    diagramKey: 'child-pose',
                     name: 'Child’s Pose Lat Reach + 4-4-4-4 Box Breathing',
                     durationSec: 180,
-                    repsLabel: '3 min nasal breathing',
-                    target: 'Lat Width Stretch & Recovery',
-                    cue: 'Knees wide, walk fingers far forward on floor, breathe deep into side ribs.'
+                    repsLabel: '3 min nasal recovery',
+                    target: 'Lat Width Stretch & Nervous System',
+                    cue: 'Knees wide, walk fingers far forward on floor, breathe deep into side ribs.',
+                    steps: [
+                        'Mat par ghutne wide rakh kar hips heels par tikayein aur dono haath aage jitna door ho stretch karein.',
+                        'Maatha mat par rakhein aur armpits ko floor ki taraf dheere sink hone dein.',
+                        'Har 45 sec par haath thoda left phir right walk karein taaki dono lats mein deep length stretch aaye.'
+                    ],
+                    breathing: {
+                        pattern: 'Box Breathing: 4s Inhale • 4s Hold • 4s Exhale • 4s Pause',
+                        inhale: '4 second naak se saas lein — feel karein ki peeche lower back aur side ribs phool rahi hain.',
+                        exhale: '4–6 second muh se dheere saas chodein — heart rate aur cortisol dono tezi se drop honge.'
+                    },
+                    feelRight: 'Lats (armpits ke neeche), shoulders aur poori spine mein soothing deep stretch feel hoga.',
+                    mistake: 'Tez shallow breathing mat karein — slow deep exhale hi recovery ko boost karta hai.'
                 }
             ]
         }
     ]
 };
+
+function CardioDrillDiagram({ diagramKey, colors, isDark, size = 'card' }) {
+    const [paused, setPaused] = useState(false);
+    const [slowMode, setSlowMode] = useState(false);
+    const [reduceMotion, setReduceMotion] = useState(false);
+
+    useEffect(() => {
+        if (typeof window === 'undefined' || !window.matchMedia) return;
+        const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+        setReduceMotion(mq.matches);
+        const handler = (e) => setReduceMotion(e.matches);
+        mq.addEventListener?.('change', handler);
+        return () => mq.removeEventListener?.('change', handler);
+    }, []);
+
+    const isAnimated = !paused && !reduceMotion;
+    const isLarge = size === 'modal';
+
+    // Flat editorial anatomical palette (high contrast in both dark & light themes)
+    const bodyFront = isDark ? '#F4F4F5' : '#18181B';
+    const bodyMid = isDark ? '#D4D4D8' : '#3F3F46';
+    const bodyBack = isDark ? '#52525B' : '#A1A1AA';
+    const shortsFront = isDark ? '#27272A' : '#3F3F46';
+    const shoeFront = isDark ? '#E4E4E7' : '#27272A';
+    const shoeSole = isDark ? colors.accent : '#0059FF';
+    const jointPin = isDark ? '#0A0A0B' : '#FFFFFF';
+    const matColor = isDark ? '#27272A' : '#D6D6D1';
+    const gridColor = isDark ? '#18181B' : '#E5E7EB';
+    const focusRed = '#EF4444';
+    const exhaleColor = isDark ? colors.accent : '#0059FF';
+    const inhaleColor = '#38BDF8';
+
+    const sec = (baseSec) => `${(baseSec * (slowMode ? 1.65 : 1)).toFixed(2)}s`;
+
+    // =========================================================================
+    // SCULPTED ANATOMICAL PRIMITIVES (LOCAL-SPACE RIGS FOR ZERO DISTORTION)
+    // =========================================================================
+
+    // Tapered organic limb segment from (0,0) straight down to (0, L)
+    const limbPath = (L, rTop, rBot, bulge = 1.1) =>
+        `M ${-rTop} 0 ` +
+        `C ${-(rTop + bulge)} ${(L * 0.28).toFixed(1)}, ${-(rBot + bulge * 0.45)} ${(L * 0.72).toFixed(1)}, ${-rBot} ${L} ` +
+        `A ${rBot} ${rBot} 0 0 0 ${rBot} ${L} ` +
+        `C ${rBot + bulge * 0.45} ${(L * 0.72).toFixed(1)}, ${rTop + bulge} ${(L * 0.28).toFixed(1)}, ${rTop} 0 ` +
+        `A ${rTop} ${rTop} 0 0 0 ${-rTop} 0 Z`;
+
+    // Side-profile athletic head with neck, cranium, nose & chin (neck base at 0,0; faces +x)
+    const renderHeadSide = (x, y, fill = bodyFront, scale = 1, rot = 0) => (
+        <g transform={`translate(${x},${y}) rotate(${rot}) scale(${scale})`}>
+            <path
+                d="M -2.6 1.5 L -2.6 -3.5 C -5.8 -4.4 -7.2 -8.2 -6 -12.4 C -4.6 -16 1 -17 5 -15 C 7.2 -13.8 7.7 -10.5 7.4 -8.6 L 8.6 -7.2 L 7.2 -6.4 C 7 -4.4 5.7 -3.3 3.2 -2.9 L 2.8 1.5 Z"
+                fill={fill}
+            />
+        </g>
+    );
+
+    // Front-view athletic head with jawline & neck (neck base at 0,0)
+    const renderHeadFront = (x, y, fill = bodyFront, scale = 1) => (
+        <g transform={`translate(${x},${y}) scale(${scale})`}>
+            <path d="M -2.8 2 L -2.6 -4.2 L 2.6 -4.2 L 2.8 2 Z" fill={fill} />
+            <path
+                d="M 0 -16.8 C 5 -16.8 6.5 -13.2 5.9 -8.6 C 5.4 -5 3.1 -3.1 0 -3.1 C -3.1 -3.1 -5.4 -5 -5.9 -8.6 C -6.5 -13.2 -5 -16.8 0 -16.8 Z"
+                fill={fill}
+            />
+        </g>
+    );
+
+    // Sculpted athletic shoe in side view (ankle pivot at 0,0; sole bottom at y=+7; faces +x)
+    const renderShoeSide = (fill = shoeFront, accentSole = shoeSole, dir = 1) => (
+        <g transform={`scale(${dir}, 1)`}>
+            <path
+                d="M -3.8 -1 L 2.6 -1 Q 5.8 2.2 11.4 3.4 Q 14 4.1 13.4 6.1 Q 12.8 7 10.2 7 L -4.8 7 Q -6.4 7 -5.8 4.2 Z"
+                fill={fill}
+            />
+            <line x1="-5" y1="6.7" x2="12.8" y2="6.7" stroke={accentSole} strokeWidth="1.5" strokeLinecap="round" />
+        </g>
+    );
+
+    // Sculpted open palm / fingers (wrist at 0,0; points down +y)
+    const renderHand = (fill = bodyFront, fist = false) =>
+        fist ? (
+            <path
+                d="M -3.6 -0.8 Q -4.4 3.2 -2.6 5.6 Q 0 6.8 3 5.4 Q 4.5 3.4 3.8 -0.8 Z"
+                fill={fill}
+            />
+        ) : (
+            <path
+                d="M -2.2 0 L 2.4 0 L 3.3 5.2 Q 2.9 7.8 0.8 8.2 L -1.2 8.2 Q -2.8 7.5 -2.8 4.8 L -4.1 3.1 Q -4.4 1.6 -2.9 1.2 Z"
+                fill={fill}
+            />
+        );
+
+    // Synced Breathing HUD Pill
+    const renderBreathHud = (baseSec, inVals, inKeys, exVals, exKeys, inText, exText) => {
+        const d = sec(baseSec);
+        return (
+            <g>
+                <rect
+                    x="18"
+                    y="4"
+                    width="224"
+                    height="17"
+                    rx="8.5"
+                    fill={colors.elevated}
+                    stroke={colors.border}
+                    strokeWidth="0.9"
+                />
+                {!isAnimated ? (
+                    <text
+                        x="130"
+                        y="15"
+                        textAnchor="middle"
+                        fill={exhaleColor}
+                        fontSize="7.6"
+                        fontWeight="800"
+                        style={{ fontFamily: "'JetBrains Mono', monospace" }}
+                    >
+                        {exText}
+                    </text>
+                ) : (
+                    <>
+                        <g opacity="1">
+                            <circle cx="30" cy="12.5" r="2.8" fill={inhaleColor} />
+                            <text
+                                x="134"
+                                y="15.2"
+                                textAnchor="middle"
+                                fill={inhaleColor}
+                                fontSize="7.8"
+                                fontWeight="900"
+                                style={{ fontFamily: "'JetBrains Mono', monospace" }}
+                            >
+                                {inText}
+                            </text>
+                            <animate attributeName="opacity" values={inVals} keyTimes={inKeys} dur={d} repeatCount="indefinite" />
+                        </g>
+                        <g opacity="0">
+                            <circle cx="30" cy="12.5" r="2.8" fill={exhaleColor} />
+                            <text
+                                x="134"
+                                y="15.2"
+                                textAnchor="middle"
+                                fill={exhaleColor}
+                                fontSize="7.8"
+                                fontWeight="900"
+                                style={{ fontFamily: "'JetBrains Mono', monospace" }}
+                            >
+                                {exText}
+                            </text>
+                            <animate attributeName="opacity" values={exVals} keyTimes={exKeys} dur={d} repeatCount="indefinite" />
+                        </g>
+                    </>
+                )}
+            </g>
+        );
+    };
+
+    const renderFloor = (y = 148) => (
+        <g>
+            <line x1="12" y1={y} x2="248" y2={y} stroke={colors.border} strokeWidth="1.4" />
+            <rect x="26" y={y - 3} width="208" height="3.6" rx="1.8" fill={matColor} />
+        </g>
+    );
+
+    // =========================================================================
+    // ALL 12 BIOMECHANICALLY ACCURATE ANIMATED SCENES (viewBox 260 x 160)
+    // =========================================================================
+
+    const renderScene = () => {
+        switch (diagramKey) {
+            /* 1. HIGH-KNEE MARCH + OVERHEAD LAT SWINGS */
+            case 'overhead-march': {
+                const d = sec(2.2);
+                const hipX = 122;
+                const hipY = 92;
+                const shX = 122;
+                const shY = 60;
+                return (
+                    <>
+                        {renderBreathHud(
+                            2.2,
+                            '1;1;0;0;1',
+                            '0;0.45;0.52;0.96;1',
+                            '0;0;1;1;0',
+                            '0;0.48;0.55;0.96;1',
+                            'INHALE (SWING OVERHEAD ↑)',
+                            'EXHALE (DRIVE ARMS DOWN ↓)'
+                        )}
+                        {renderFloor(148)}
+
+                        <g>
+                            {isAnimated && (
+                                <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2; 0,0; 0,-2; 0,0" dur={d} repeatCount="indefinite" />
+                            )}
+
+                            {/* FAR ARM (Full Overhead Lat Swing) */}
+                            <g transform={`translate(${shX},${shY})`}>
+                                <g>
+                                    {isAnimated && (
+                                        <animateTransform attributeName="transform" type="rotate" values="10; -168; 10" dur={d} repeatCount="indefinite" />
+                                    )}
+                                    <path d={limbPath(16.5, 3.6, 2.7, 0.8)} fill={bodyBack} />
+                                    <g transform="translate(0,16.5) rotate(-8)">
+                                        <path d={limbPath(15, 2.7, 1.9, 0.6)} fill={bodyBack} />
+                                        <g transform="translate(0,15)">{renderHand(bodyBack)}</g>
+                                    </g>
+                                </g>
+                            </g>
+
+                            {/* FAR LEG (Alternating High-Knee 90° L-Lift) */}
+                            <g transform={`translate(${hipX},${hipY})`}>
+                                <g>
+                                    {isAnimated && (
+                                        <animateTransform attributeName="transform" type="rotate" values="-88; 4; -88" dur={d} repeatCount="indefinite" />
+                                    )}
+                                    <path d={limbPath(25, 5.4, 3.6, 1.2)} fill={bodyBack} />
+                                    <g transform="translate(0,25)">
+                                        <g>
+                                            {isAnimated && (
+                                                <animateTransform attributeName="transform" type="rotate" values="88; 0; 88" dur={d} repeatCount="indefinite" />
+                                            )}
+                                            <path d={limbPath(24, 3.6, 2.3, 1.4)} fill={bodyBack} />
+                                            <g transform="translate(0,24)">{renderShoeSide(bodyBack, bodyBack)}</g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+
+                            {/* SCULPTED SIDE TORSO + SHORTS + GLOWING LATS */}
+                            <path
+                                d="M 114 58 Q 124 55 130 61 Q 132 72 128 84 L 128 96 L 114 96 Q 112 78 114 58 Z"
+                                fill={bodyFront}
+                            />
+                            {/* Athletic Shorts Band */}
+                            <path d="M 113.5 85 L 128.5 85 L 129.5 99 L 113 99 Z" fill={shortsFront} />
+                            {/* Glowing Lat Wing */}
+                            <path d="M 116 64 Q 122 66 123 81 Q 116 80 115 68 Z" fill={focusRed}>
+                                {isAnimated && <animate attributeName="opacity" values="0.35;1;0.35" dur={d} repeatCount="indefinite" />}
+                            </path>
+                            {renderHeadSide(123, 55, bodyFront, 0.96)}
+
+                            {/* NEAR LEG (Alternating 90° L-Lift + Straight 12:00 Foot) */}
+                            <g transform={`translate(${hipX},${hipY})`}>
+                                <g>
+                                    {isAnimated && (
+                                        <animateTransform attributeName="transform" type="rotate" values="4; -88; 4" dur={d} repeatCount="indefinite" />
+                                    )}
+                                    <path d={limbPath(25, 5.8, 3.8, 1.4)} fill={bodyFront} />
+                                    <path d="M -6.2 0 L 6.2 0 L 5.2 13 L -5.6 13 Z" fill={shortsFront} />
+                                    <g transform="translate(0,25)">
+                                        <g>
+                                            {isAnimated && (
+                                                <animateTransform attributeName="transform" type="rotate" values="0; 88; 0" dur={d} repeatCount="indefinite" />
+                                            )}
+                                            <path d={limbPath(24, 3.8, 2.4, 1.6)} fill={bodyFront} />
+                                            <g transform="translate(0,24)">{renderShoeSide(shoeFront, exhaleColor)}</g>
+                                        </g>
+                                        <circle cx="0" cy="0" r="1.8" fill={jointPin} />
+                                    </g>
+                                </g>
+                            </g>
+
+                            {/* NEAR ARM (Full Overhead Lat Swing) */}
+                            <g transform={`translate(${shX},${shY})`}>
+                                <g>
+                                    {isAnimated && (
+                                        <animateTransform attributeName="transform" type="rotate" values="10; -168; 10" dur={d} repeatCount="indefinite" />
+                                    )}
+                                    <path d={limbPath(16.5, 4.1, 2.9, 1)} fill={bodyMid} />
+                                    <circle cx="0" cy="0" r="4.2" fill={bodyFront} />
+                                    <g transform="translate(0,16.5) rotate(-8)">
+                                        <path d={limbPath(15, 2.9, 2, 0.8)} fill={exhaleColor} />
+                                        <g transform="translate(0,15)">{renderHand(exhaleColor)}</g>
+                                        <circle cx="0" cy="0" r="1.6" fill={jointPin} />
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+
+                        {/* Overhead Arc & 90° L-Lift Guides */}
+                        <path d="M 156 58 A 35 35 0 0 0 128 24" fill="none" stroke={inhaleColor} strokeWidth="1.5" strokeDasharray="3 2" />
+                        <polyline points="132,21 126,24 131,28" fill="none" stroke={inhaleColor} strokeWidth="1.5" strokeLinecap="round" />
+                        <text x="164" y="42" fill={inhaleColor} fontSize="7.4" fontWeight="800">OPEN LATS</text>
+                        <text x="164" y="96" fill={exhaleColor} fontSize="7.4" fontWeight="800">90° KNEE</text>
+                        <text x="164" y="106" fill={colors.muted} fontSize="6.8" fontWeight="700">FOOT 12:00</text>
+                    </>
+                );
+            }
+
+            /* 2. WALL SCAPULAR SLIDES (W -> Y WALL ANGELS, FRONT ANATOMY) */
+            case 'wall-slide': {
+                const d = sec(4.2);
+                const cx = 130;
+                return (
+                    <>
+                        {renderBreathHud(
+                            4.2,
+                            '0;0;1;1;0',
+                            '0;0.48;0.54;0.96;1',
+                            '1;1;0;0;1',
+                            '0;0.44;0.50;0.96;1',
+                            'INHALE ↓ (TUCK TO W)',
+                            'EXHALE ↑ (SLIDE TO Y)'
+                        )}
+                        {/* Wall Panel */}
+                        <rect x="46" y="25" width="168" height="123" rx="6" fill={colors.elevated} stroke={colors.border} strokeWidth="1" strokeDasharray="4 3" />
+                        <text x="54" y="36" fill={colors.muted} fontSize="6.8" fontWeight="800">BACK, ELBOWS & WRISTS ON WALL</text>
+                        {renderFloor(148)}
+
+                        {/* Standing Front Legs (Quads + Tapered Calves + Parallel 12:00 Shoes) */}
+                        <g transform="translate(121, 93)">
+                            <path d={limbPath(25, 5.4, 3.6, 1.3)} fill={bodyFront} />
+                            <g transform="translate(0, 25)">
+                                <path d={limbPath(23, 3.6, 2.3, 1.4)} fill={bodyFront} />
+                                <ellipse cx="0" cy="24.5" rx="5.2" ry="2.6" fill={shoeFront} />
+                                <line x1="-4.5" y1="26.5" x2="4.5" y2="26.5" stroke={shoeSole} strokeWidth="1.4" strokeLinecap="round" />
+                            </g>
+                        </g>
+                        <g transform="translate(139, 93)">
+                            <path d={limbPath(25, 5.4, 3.6, 1.3)} fill={bodyFront} />
+                            <g transform="translate(0, 25)">
+                                <path d={limbPath(23, 3.6, 2.3, 1.4)} fill={bodyFront} />
+                                <ellipse cx="0" cy="24.5" rx="5.2" ry="2.6" fill={shoeFront} />
+                                <line x1="-4.5" y1="26.5" x2="4.5" y2="26.5" stroke={shoeSole} strokeWidth="1.4" strokeLinecap="round" />
+                            </g>
+                        </g>
+
+                        {/* V-Taper Front Torso + Shorts */}
+                        <path
+                            d="M 111 60 Q 130 56 149 60 L 142 88 L 118 88 Z"
+                            fill={bodyFront}
+                        />
+                        <path d="M 117 86 L 143 86 L 146 105 L 132 105 L 130 98 L 128 105 L 114 105 Z" fill={shortsFront} />
+
+                        {/* Glowing Lower Traps / Serratus V-Zone */}
+                        <path d="M 116 63 L 144 63 L 137 82 L 123 82 Z" fill={focusRed}>
+                            {isAnimated && <animate attributeName="opacity" values="0.3;0.95;0.3" dur={d} repeatCount="indefinite" />}
+                        </path>
+                        {renderHeadFront(cx, 57, bodyFront, 0.96)}
+
+                        {/* LEFT ARTICULATED ARM: Exact W (+65/+115) <-> Y (+145/0) */}
+                        <g transform="translate(113, 62)">
+                            <g>
+                                {isAnimated && (
+                                    <animateTransform attributeName="transform" type="rotate" values="65; 145; 65" dur={d} repeatCount="indefinite" />
+                                )}
+                                <path d={limbPath(17, 4.2, 3, 1)} fill={bodyFront} />
+                                <g transform="translate(0, 17)">
+                                    <g>
+                                        {isAnimated && (
+                                            <animateTransform attributeName="transform" type="rotate" values="115; 0; 115" dur={d} repeatCount="indefinite" />
+                                        )}
+                                        <path d={limbPath(15.5, 3, 2.1, 0.8)} fill={exhaleColor} />
+                                        <g transform="translate(0, 15.5)">{renderHand(exhaleColor)}</g>
+                                    </g>
+                                    <circle cx="0" cy="0" r="1.7" fill={jointPin} />
+                                </g>
+                            </g>
+                            <circle cx="0" cy="0" r="4.3" fill={bodyFront} />
+                        </g>
+
+                        {/* RIGHT ARTICULATED ARM: Exact Mirror W (-65/-115) <-> Y (-145/0) */}
+                        <g transform="translate(147, 62)">
+                            <g>
+                                {isAnimated && (
+                                    <animateTransform attributeName="transform" type="rotate" values="-65; -145; -65" dur={d} repeatCount="indefinite" />
+                                )}
+                                <path d={limbPath(17, 4.2, 3, 1)} fill={bodyFront} />
+                                <g transform="translate(0, 17)">
+                                    <g>
+                                        {isAnimated && (
+                                            <animateTransform attributeName="transform" type="rotate" values="-115; 0; -115" dur={d} repeatCount="indefinite" />
+                                        )}
+                                        <path d={limbPath(15.5, 3, 2.1, 0.8)} fill={exhaleColor} />
+                                        <g transform="translate(0, 15.5)">{renderHand(exhaleColor)}</g>
+                                    </g>
+                                    <circle cx="0" cy="0" r="1.7" fill={jointPin} />
+                                </g>
+                            </g>
+                            <circle cx="0" cy="0" r="4.3" fill={bodyFront} />
+                        </g>
+                    </>
+                );
+            }
+
+            /* 3. WORLD'S GREATEST STRETCH + THORACIC REACH */
+            case 'thoracic-reach': {
+                const d = sec(4.6);
+                return (
+                    <>
+                        {renderBreathHud(
+                            4.6,
+                            '0;0;1;1;0',
+                            '0;0.48;0.54;0.96;1',
+                            '1;1;0;0;1',
+                            '0;0.44;0.50;0.96;1',
+                            'INHALE (ELBOW TO ANKLE)',
+                            'EXHALE (TWIST TO CEILING ↑)'
+                        )}
+                        {renderFloor(148)}
+
+                        {/* BACK EXTENDED LUNGE LEG (Hip 116,112 -> Knee 84,126 -> Ankle 50,141) */}
+                        <g transform="translate(116, 112) rotate(68)">
+                            <path d={limbPath(34, 6.2, 4.2, 1.4)} fill={bodyBack} />
+                            <g transform="translate(0, 34) rotate(-5)">
+                                <path d={limbPath(34, 4.2, 2.6, 1.4)} fill={bodyBack} />
+                                <g transform="translate(0, 34) rotate(-63)">{renderShoeSide(bodyBack, bodyBack)}</g>
+                            </g>
+                        </g>
+
+                        {/* SUPPORT (FAR) ARM PLANTED ON MAT */}
+                        <g transform="translate(152, 86) rotate(8)">
+                            <path d={limbPath(26, 4.2, 3, 0.9)} fill={bodyBack} />
+                            <g transform="translate(0, 26) rotate(-4)">
+                                <path d={limbPath(26, 3, 2.1, 0.7)} fill={bodyBack} />
+                                <g transform="translate(0, 26) rotate(-88)">{renderHand(bodyBack)}</g>
+                            </g>
+                        </g>
+
+                        {/* FRONT 90° LUNGE LEG (Hip 116,112 -> Knee 153,110 -> Ankle 156,141) */}
+                        <g transform="translate(116, 112) rotate(-93)">
+                            <path d={limbPath(37, 6.8, 4.5, 1.6)} fill={bodyFront} />
+                            <path d="M -7 0 L 7 0 L 6 16 L -6.5 16 Z" fill={shortsFront} />
+                            <g transform="translate(0, 37) rotate(89)">
+                                <path d={limbPath(30, 4.4, 2.8, 1.6)} fill={bodyFront} />
+                                <g transform="translate(0, 30)">{renderShoeSide(shoeFront, shoeSole)}</g>
+                                <circle cx="0" cy="0" r="2" fill={jointPin} />
+                            </g>
+                        </g>
+
+                        {/* ANGLED TORSO + GLOWING T-SPINE / CHEST */}
+                        <path
+                            d="M 108 111 L 146 80 Q 156 80 158 88 L 122 118 Z"
+                            fill={bodyFront}
+                        />
+                        <ellipse cx="136" cy="96" rx="13" ry="6.5" fill={focusRed} transform="rotate(-36 136 96)">
+                            {isAnimated && <animate attributeName="opacity" values="0.35;1;0.35" dur={d} repeatCount="indefinite" />}
+                        </ellipse>
+
+                        {/* HEAD FOLLOWING THE REACHING HAND */}
+                        <g transform="translate(160, 82)">
+                            <g>
+                                {isAnimated && (
+                                    <animateTransform attributeName="transform" type="rotate" values="18; -24; -24; 18" keyTimes="0;0.42;0.58;1" dur={d} repeatCount="indefinite" />
+                                )}
+                                {renderHeadSide(0, 0, bodyFront, 1.02, 22)}
+                            </g>
+                        </g>
+
+                        {/* ACTIVE THORACIC REACH ARM (Pivots cleanly at Shoulder 150,86: Ankle -> Ceiling!) */}
+                        <g transform="translate(150, 86)">
+                            <g>
+                                {isAnimated && (
+                                    <animateTransform
+                                        attributeName="transform"
+                                        type="rotate"
+                                        values="12; -176; -176; 12"
+                                        keyTimes="0;0.42;0.58;1"
+                                        dur={d}
+                                        repeatCount="indefinite"
+                                    />
+                                )}
+                                <path d={limbPath(24, 4.4, 3.2, 1)} fill={bodyMid} />
+                                <g transform="translate(0, 24)">
+                                    <g>
+                                        {isAnimated && (
+                                            <animateTransform
+                                                attributeName="transform"
+                                                type="rotate"
+                                                values="-38; 0; 0; -38"
+                                                keyTimes="0;0.42;0.58;1"
+                                                dur={d}
+                                                repeatCount="indefinite"
+                                            />
+                                        )}
+                                        <path d={limbPath(23, 3.2, 2.2, 0.8)} fill={exhaleColor} />
+                                        <g transform="translate(0, 23)">{renderHand(exhaleColor)}</g>
+                                    </g>
+                                    <circle cx="0" cy="0" r="1.8" fill={jointPin} />
+                                </g>
+                            </g>
+                            <circle cx="0" cy="0" r="4.5" fill={bodyFront} />
+                        </g>
+
+                        {/* Thoracic Opening Arc */}
+                        <path d="M 192 120 A 46 46 0 0 0 166 36" fill="none" stroke={exhaleColor} strokeWidth="1.6" strokeDasharray="3 2" />
+                        <polyline points="171,33 165,36 169,41" fill="none" stroke={exhaleColor} strokeWidth="1.6" strokeLinecap="round" />
+                        <text x="200" y="64" fill={exhaleColor} fontSize="7.5" fontWeight="800">OPEN</text>
+                        <text x="200" y="74" fill={colors.muted} fontSize="7" fontWeight="700">T-SPINE</text>
+                    </>
+                );
+            }
+
+            /* 4. PIKE PUSH-UP + TOP SHOULDER TAP (RIGID KINEMATIC PYRAMID) */
+            case 'pike-pushup': {
+                const d = sec(4.4);
+                return (
+                    <>
+                        {renderBreathHud(
+                            4.4,
+                            '1;1;0;0;1',
+                            '0;0.34;0.40;0.96;1',
+                            '0;0;1;1;0',
+                            '0;0.38;0.44;0.96;1',
+                            'INHALE (DIP HEAD FORWARD ↓)',
+                            'EXHALE (PRESS + SHOULDER TAP ↑)'
+                        )}
+                        {renderFloor(148)}
+
+                        {/* FAR SUPPORTING ARM (Stays planted during tap!) */}
+                        <polyline
+                            points="166,102 172,123 176,144"
+                            fill="none"
+                            stroke={bodyBack}
+                            strokeWidth="6.4"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                        >
+                            {isAnimated && (
+                                <animate
+                                    attributeName="points"
+                                    values="166,102 172,123 176,144; 186,122 162,124 176,144; 166,102 172,123 176,144; 166,102 172,123 176,144"
+                                    keyTimes="0;0.36;0.66;1"
+                                    dur={d}
+                                    repeatCount="indefinite"
+                                />
+                            )}
+                        </polyline>
+
+                        {/* FAR LEG */}
+                        <line x1="78" y1="141" x2="122" y2="62" stroke={bodyBack} strokeWidth="8.4" strokeLinecap="round">
+                            {isAnimated && (
+                                <>
+                                    <animate attributeName="x2" values="122;142;122;122" keyTimes="0;0.36;0.66;1" dur={d} repeatCount="indefinite" />
+                                    <animate attributeName="y2" values="62;78;62;62" keyTimes="0;0.36;0.66;1" dur={d} repeatCount="indefinite" />
+                                </>
+                            )}
+                        </line>
+
+                        {/* FRONT STRAIGHT PIKE LEG (Ankle fixed at 70,141) */}
+                        <line x1="70" y1="141" x2="118" y2="60" stroke={bodyFront} strokeWidth="10.2" strokeLinecap="round">
+                            {isAnimated && (
+                                <>
+                                    <animate attributeName="x2" values="118;138;118;118" keyTimes="0;0.36;0.66;1" dur={d} repeatCount="indefinite" />
+                                    <animate attributeName="y2" values="60;76;60;60" keyTimes="0;0.36;0.66;1" dur={d} repeatCount="indefinite" />
+                                </>
+                            )}
+                        </line>
+                        <g transform="translate(70, 141)">{renderShoeSide(shoeFront, shoeSole)}</g>
+
+                        {/* PIKE TORSO + SHORTS */}
+                        <line x1="118" y1="60" x2="162" y2="100" stroke={bodyFront} strokeWidth="15" strokeLinecap="round">
+                            {isAnimated && (
+                                <>
+                                    <animate attributeName="x1" values="118;138;118;118" keyTimes="0;0.36;0.66;1" dur={d} repeatCount="indefinite" />
+                                    <animate attributeName="y1" values="60;76;60;60" keyTimes="0;0.36;0.66;1" dur={d} repeatCount="indefinite" />
+                                    <animate attributeName="x2" values="162;182;162;162" keyTimes="0;0.36;0.66;1" dur={d} repeatCount="indefinite" />
+                                    <animate attributeName="y2" values="100;121;100;100" keyTimes="0;0.36;0.66;1" dur={d} repeatCount="indefinite" />
+                                </>
+                            )}
+                        </line>
+
+                        {/* GLOWING FRONT/SIDE DELT CAP & SERRATUS */}
+                        <circle cx="162" cy="100" r="8.5" fill={focusRed}>
+                            {isAnimated && (
+                                <>
+                                    <animate attributeName="cx" values="162;182;162;162" keyTimes="0;0.36;0.66;1" dur={d} repeatCount="indefinite" />
+                                    <animate attributeName="cy" values="100;121;100;100" keyTimes="0;0.36;0.66;1" dur={d} repeatCount="indefinite" />
+                                    <animate attributeName="opacity" values="0.5;1;0.9;0.5" keyTimes="0;0.36;0.66;1" dur={d} repeatCount="indefinite" />
+                                </>
+                            )}
+                        </circle>
+
+                        {/* HEAD DIPPING INTO TRIANGLE POINT */}
+                        <g>
+                            {isAnimated && (
+                                <animateTransform attributeName="transform" type="translate" values="0,0; 20,21; 0,0; 0,0" keyTimes="0;0.36;0.66;1" dur={d} repeatCount="indefinite" />
+                            )}
+                            {renderHeadSide(171, 108, bodyFront, 1.02, 132)}
+                        </g>
+
+                        {/* NEAR PRESSING ARM -> LIFTS FOR SHOULDER TAP AT TOP! */}
+                        <polyline
+                            points="162,100 166,122 170,144"
+                            fill="none"
+                            stroke={exhaleColor}
+                            strokeWidth="7.4"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                        >
+                            {isAnimated && (
+                                <animate
+                                    attributeName="points"
+                                    values="162,100 166,122 170,144; 182,121 156,124 170,144; 162,100 166,122 170,144; 162,100 150,117 166,102; 162,100 166,122 170,144"
+                                    keyTimes="0;0.36;0.66;0.82;1"
+                                    dur={d}
+                                    repeatCount="indefinite"
+                                />
+                            )}
+                        </polyline>
+                        <line x1="166" y1="145" x2="180" y2="145" stroke={exhaleColor} strokeWidth="4.2" strokeLinecap="round">
+                            {isAnimated && (
+                                <animate attributeName="opacity" values="1;1;1;0;1" keyTimes="0;0.68;0.74;0.82;0.96" dur={d} repeatCount="indefinite" />
+                            )}
+                        </line>
+
+                        {/* Live Shoulder Tap Callout Ring */}
+                        <circle cx="166" cy="100" r="13" fill="none" stroke={exhaleColor} strokeWidth="1.8" strokeDasharray="3 2" opacity={isAnimated ? 0 : 0.7}>
+                            {isAnimated && (
+                                <animate attributeName="opacity" values="0;0;0;1;0" keyTimes="0;0.68;0.76;0.83;0.95" dur={d} repeatCount="indefinite" />
+                            )}
+                        </circle>
+                        <text x="52" y="46" fill={exhaleColor} fontSize="7.6" fontWeight="900">INVERTED-V PIKE</text>
+                        <text x="52" y="57" fill={colors.muted} fontSize="7" fontWeight="700">DIP → PRESS → TAP</text>
+                    </>
+                );
+            }
+
+            /* 5. SHADOWBOXING + FAST SPRAWL (SCULPTED ATHLETE 2-STAGE COMBO) */
+            case 'shadowbox-sprawl': {
+                const d = sec(4.4);
+                const dPunch = sec(0.92);
+                return (
+                    <>
+                        {renderBreathHud(
+                            4.4,
+                            '0;0;1;1;0',
+                            '0;0.54;0.60;0.95;1',
+                            '1;1;0;0;1',
+                            '0;0.52;0.58;0.96;1',
+                            'FAST PLANK SPRAWL & POP UP',
+                            '6× JAB-CROSS ("SHH!" EXHALE)'
+                        )}
+                        {renderFloor(148)}
+
+                        {/* STAGE A (0% -> 56%): ATHLETIC BOXING STANCE + JAB-CROSS */}
+                        <g opacity="1">
+                            {isAnimated && (
+                                <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.52;0.58;0.95;1" dur={d} repeatCount="indefinite" />
+                            )}
+                            <g>
+                                {isAnimated && (
+                                    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2; 0,0" dur={dPunch} repeatCount="indefinite" />
+                                )}
+
+                                {/* Rear Stance Leg */}
+                                <g transform="translate(100, 96) rotate(32)">
+                                    <path d={limbPath(26, 5.6, 3.8, 1.3)} fill={bodyBack} />
+                                    <g transform="translate(0, 26) rotate(-18)">
+                                        <path d={limbPath(25, 3.8, 2.4, 1.4)} fill={bodyBack} />
+                                        <g transform="translate(0, 25) rotate(-14)">{renderShoeSide(bodyBack, bodyBack)}</g>
+                                    </g>
+                                </g>
+
+                                {/* Far Jab Arm (Snaps 1st half) */}
+                                <polyline points="111,64 128,72 135,57" fill="none" stroke={bodyBack} strokeWidth="6.4" strokeLinecap="round" strokeLinejoin="round">
+                                    {isAnimated && (
+                                        <animate
+                                            attributeName="points"
+                                            values="111,64 126,72 134,57; 111,64 146,61 180,58; 111,64 126,72 134,57; 111,64 126,72 134,57"
+                                            keyTimes="0;0.24;0.48;1"
+                                            dur={dPunch}
+                                            repeatCount="indefinite"
+                                        />
+                                    )}
+                                </polyline>
+                                <circle cx="134" cy="57" r="4.8" fill={bodyBack}>
+                                    {isAnimated && (
+                                        <animate attributeName="cx" values="134;182;134;134" keyTimes="0;0.24;0.48;1" dur={dPunch} repeatCount="indefinite" />
+                                    )}
+                                </circle>
+
+                                {/* Lead Stance Leg */}
+                                <g transform="translate(104, 96) rotate(-32)">
+                                    <path d={limbPath(26, 6, 4, 1.5)} fill={bodyFront} />
+                                    <path d="M -6.4 0 L 6.4 0 L 5.4 13 L -5.6 13 Z" fill={shortsFront} />
+                                    <g transform="translate(0, 26) rotate(24)">
+                                        <path d={limbPath(25, 4, 2.5, 1.5)} fill={bodyFront} />
+                                        <g transform="translate(0, 25) rotate(8)">{renderShoeSide(shoeFront, shoeSole)}</g>
+                                    </g>
+                                </g>
+
+                                {/* Leaning Torso + Shorts + Red Delt/Core */}
+                                <path d="M 96 60 Q 112 58 117 65 L 111 98 L 95 98 Z" fill={bodyFront} />
+                                <path d="M 94 87 L 112 87 L 113 101 L 94 101 Z" fill={shortsFront} />
+                                <circle cx="108" cy="65" r="7" fill={focusRed} />
+                                <ellipse cx="105" cy="80" rx="5" ry="8" fill={focusRed} opacity="0.65" />
+                                {renderHeadSide(112, 57, bodyFront, 1.0, 6)}
+
+                                {/* Near Cross Arm (Snaps 2nd half with glove!) */}
+                                <polyline points="105,66 121,76 128,59" fill="none" stroke={exhaleColor} strokeWidth="6.8" strokeLinecap="round" strokeLinejoin="round">
+                                    {isAnimated && (
+                                        <animate
+                                            attributeName="points"
+                                            values="105,66 121,76 128,59; 105,66 121,76 128,59; 105,66 148,63 190,60; 105,66 121,76 128,59"
+                                            keyTimes="0;0.50;0.74;1"
+                                            dur={dPunch}
+                                            repeatCount="indefinite"
+                                        />
+                                    )}
+                                </polyline>
+                                <circle cx="190" cy="60" r="5.2" fill={exhaleColor}>
+                                    {isAnimated && (
+                                        <>
+                                            <animate attributeName="cx" values="128;128;192;128" keyTimes="0;0.50;0.74;1" dur={dPunch} repeatCount="indefinite" />
+                                            <animate attributeName="cy" values="59;59;60;59" keyTimes="0;0.50;0.74;1" dur={dPunch} repeatCount="indefinite" />
+                                        </>
+                                    )}
+                                </circle>
+
+                                {/* Snap Impact Lines */}
+                                <g stroke={exhaleColor} strokeWidth="2" strokeLinecap="round" opacity={isAnimated ? 0 : 1}>
+                                    <line x1="201" y1="54" x2="216" y2="54" />
+                                    <line x1="203" y1="60" x2="222" y2="60" />
+                                    <line x1="201" y1="66" x2="216" y2="66" />
+                                    {isAnimated && (
+                                        <animate attributeName="opacity" values="0;0.85;0;0;1;0" keyTimes="0;0.24;0.38;0.66;0.74;0.9" dur={dPunch} repeatCount="indefinite" />
+                                    )}
+                                </g>
+                            </g>
+                        </g>
+
+                        {/* STAGE B (58% -> 95%): EXPLOSIVE HIGH-PLANK SPRAWL */}
+                        <g opacity={isAnimated ? 0 : 0.22}>
+                            {isAnimated && (
+                                <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.54;0.60;0.94;1" dur={d} repeatCount="indefinite" />
+                            )}
+                            {/* Far Arm & Leg */}
+                            <line x1="184" y1="86" x2="184" y2="144" stroke={bodyBack} strokeWidth="5.8" strokeLinecap="round" />
+                            {/* Rigid Athletic Sprawl Plank */}
+                            <path d="M 48 140 L 122 108 L 180 86" fill="none" stroke={bodyFront} strokeWidth="11.5" strokeLinecap="round" strokeLinejoin="round" />
+                            <path d="M 102 108 L 126 98 L 131 110 L 107 120 Z" fill={shortsFront} />
+                            <ellipse cx="144" cy="100" rx="16" ry="5.5" fill={focusRed} transform="rotate(-22 144 100)" />
+                            {renderHeadSide(194, 82, bodyFront, 1.0, 22)}
+                            <g transform="translate(46, 141) rotate(-22)">{renderShoeSide(shoeFront, shoeSole)}</g>
+                            {/* Near Support Arm */}
+                            <g transform="translate(178, 86)">
+                                <path d={limbPath(29, 4.4, 3.2, 0.9)} fill={inhaleColor} />
+                                <g transform="translate(0, 29)">
+                                    <path d={limbPath(28, 3.2, 2.2, 0.7)} fill={inhaleColor} />
+                                    <g transform="translate(0, 28) rotate(-88)">{renderHand(inhaleColor)}</g>
+                                </g>
+                            </g>
+                            <line x1="20" y1="130" x2="36" y2="130" stroke={inhaleColor} strokeWidth="2" />
+                            <line x1="16" y1="138" x2="34" y2="138" stroke={inhaleColor} strokeWidth="2" />
+                            <text x="120" y="54" textAnchor="middle" fill={inhaleColor} fontSize="8" fontWeight="900">
+                                EXPLOSIVE PLANK SPRAWL!
+                            </text>
+                        </g>
+                    </>
+                );
+            }
+
+            /* 6. PRONE Y-T-W BACK FLIES — TOP-DOWN SCULPTED BACK ANATOMY */
+            case 'prone-ytw': {
+                const d = sec(5.4);
+                return (
+                    <>
+                        {renderBreathHud(
+                            5.4,
+                            '1;0;1;0;1;0;1',
+                            '0;0.14;0.33;0.47;0.66;0.80;1',
+                            '0;1;0;1;0;1;0',
+                            '0;0.14;0.33;0.47;0.66;0.80;1',
+                            'INHALE (SHIFT SHAPE)',
+                            'EXHALE (SQUEEZE REAR DELTS)'
+                        )}
+                        {/* Exercise Mat Top-Down */}
+                        <rect x="34" y="26" width="192" height="122" rx="12" fill={colors.elevated} stroke={colors.border} strokeWidth="1" />
+                        <text x="44" y="38" fill={colors.muted} fontSize="6.8" fontWeight="800">TOP VIEW • THUMBS UP</text>
+
+                        {/* Live Shape Badge: Y -> T -> W */}
+                        <g style={{ fontFamily: "'Barlow Condensed', sans-serif" }} fontSize="22" fontWeight="900">
+                            <text x="208" y="48" textAnchor="middle" fill={exhaleColor}>
+                                Y
+                                {isAnimated && (
+                                    <animate attributeName="opacity" values="1;1;0;0;0;0;1" keyTimes="0;0.28;0.34;0.62;0.68;0.95;1" dur={d} repeatCount="indefinite" />
+                                )}
+                            </text>
+                            <text x="208" y="48" textAnchor="middle" fill={exhaleColor} opacity={isAnimated ? 0 : 0}>
+                                T
+                                {isAnimated && (
+                                    <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;0.30;0.36;0.62;0.68;0.95;1" dur={d} repeatCount="indefinite" />
+                                )}
+                            </text>
+                            <text x="208" y="48" textAnchor="middle" fill={exhaleColor} opacity={isAnimated ? 0 : 0}>
+                                W
+                                {isAnimated && (
+                                    <animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;0.30;0.36;0.64;0.70;0.94;1" dur={d} repeatCount="indefinite" />
+                                )}
+                            </text>
+                        </g>
+
+                        {/* Legs Lying Flat on Mat + Heels */}
+                        <g transform="translate(121, 102)">
+                            <path d={limbPath(38, 5.2, 2.8, 1.2)} fill={bodyFront} />
+                            <ellipse cx="0" cy="40" rx="3.4" ry="4.6" fill={shoeFront} />
+                        </g>
+                        <g transform="translate(139, 102)">
+                            <path d={limbPath(38, 5.2, 2.8, 1.2)} fill={bodyFront} />
+                            <ellipse cx="0" cy="40" rx="3.4" ry="4.6" fill={shoeFront} />
+                        </g>
+
+                        {/* V-Taper Upper Back + Shorts */}
+                        <path d="M 109 64 Q 130 59 151 64 L 143 96 L 117 96 Z" fill={bodyFront} />
+                        <path d="M 116 94 L 144 94 L 146 112 L 131 112 L 130 105 L 129 112 L 114 112 Z" fill={shortsFront} />
+                        {/* Spine Groove */}
+                        <line x1="130" y1="65" x2="130" y2="93" stroke={jointPin} strokeWidth="1.2" opacity="0.5" />
+
+                        {/* Glowing Rear Delts & Mid/Lower Traps */}
+                        <ellipse cx="111" cy="67" rx="6.5" ry="5" fill={focusRed}>
+                            {isAnimated && <animate attributeName="opacity" values="0.45;1;0.45" dur={sec(1.8)} repeatCount="indefinite" />}
+                        </ellipse>
+                        <ellipse cx="149" cy="67" rx="6.5" ry="5" fill={focusRed}>
+                            {isAnimated && <animate attributeName="opacity" values="0.45;1;0.45" dur={sec(1.8)} repeatCount="indefinite" />}
+                        </ellipse>
+                        <path d="M 118 67 L 142 67 L 135 89 L 125 89 Z" fill={focusRed} opacity="0.82">
+                            {isAnimated && <animate attributeName="opacity" values="0.35;0.98;0.35" dur={sec(1.8)} repeatCount="indefinite" />}
+                        </path>
+
+                        {/* Head Face-Down */}
+                        <ellipse cx="130" cy="51" rx="7.2" ry="8.4" fill={bodyFront} />
+
+                        {/* LEFT ARTICULATED ARM: Y (+142/0) -> T (+90/0) -> W (+44/+116) */}
+                        <g transform="translate(111, 67)">
+                            <g>
+                                {isAnimated && (
+                                    <animateTransform
+                                        attributeName="transform"
+                                        type="rotate"
+                                        values="142; 142; 90; 90; 44; 44; 142"
+                                        keyTimes="0;0.24;0.36;0.58;0.70;0.90;1"
+                                        dur={d}
+                                        repeatCount="indefinite"
+                                    />
+                                )}
+                                <path d={limbPath(21, 4.4, 3.2, 1)} fill={bodyMid} />
+                                <g transform="translate(0, 21)">
+                                    <g>
+                                        {isAnimated && (
+                                            <animateTransform
+                                                attributeName="transform"
+                                                type="rotate"
+                                                values="0; 0; 0; 0; 116; 116; 0"
+                                                keyTimes="0;0.24;0.36;0.58;0.70;0.90;1"
+                                                dur={d}
+                                                repeatCount="indefinite"
+                                            />
+                                        )}
+                                        <path d={limbPath(19, 3.2, 2.2, 0.8)} fill={exhaleColor} />
+                                        <g transform="translate(0, 19)">{renderHand(exhaleColor, true)}</g>
+                                    </g>
+                                    <circle cx="0" cy="0" r="1.8" fill={jointPin} />
+                                </g>
+                            </g>
+                        </g>
+
+                        {/* RIGHT ARTICULATED ARM: Exact Mirror Y (-142/0) -> T (-90/0) -> W (-44/-116) */}
+                        <g transform="translate(149, 67)">
+                            <g>
+                                {isAnimated && (
+                                    <animateTransform
+                                        attributeName="transform"
+                                        type="rotate"
+                                        values="-142; -142; -90; -90; -44; -44; -142"
+                                        keyTimes="0;0.24;0.36;0.58;0.70;0.90;1"
+                                        dur={d}
+                                        repeatCount="indefinite"
+                                    />
+                                )}
+                                <path d={limbPath(21, 4.4, 3.2, 1)} fill={bodyMid} />
+                                <g transform="translate(0, 21)">
+                                    <g>
+                                        {isAnimated && (
+                                            <animateTransform
+                                                attributeName="transform"
+                                                type="rotate"
+                                                values="0; 0; 0; 0; -116; -116; 0"
+                                                keyTimes="0;0.24;0.36;0.58;0.70;0.90;1"
+                                                dur={d}
+                                                repeatCount="indefinite"
+                                            />
+                                        )}
+                                        <path d={limbPath(19, 3.2, 2.2, 0.8)} fill={exhaleColor} />
+                                        <g transform="translate(0, 19)">{renderHand(exhaleColor, true)}</g>
+                                    </g>
+                                    <circle cx="0" cy="0" r="1.8" fill={jointPin} />
+                                </g>
+                            </g>
+                        </g>
+                    </>
+                );
+            }
+
+            /* 7. WIDE-TO-SERRATUS PUSH-UP PLUS (CHEST + TOP SCAPULAR PROTRACTION) */
+            case 'serratus-pushup': {
+                const d = sec(4.0);
+                return (
+                    <>
+                        {renderBreathHud(
+                            4.0,
+                            '1;1;0;0;1',
+                            '0;0.42;0.48;0.96;1',
+                            '0;0;1;1;0',
+                            '0;0.46;0.52;0.96;1',
+                            'INHALE (LOWER CHEST ↓)',
+                            'EXHALE (PRESS + PLUS ↑)'
+                        )}
+                        {renderFloor(148)}
+
+                        {/* FAR ARM */}
+                        <polyline points="190,88 190,116 190,144" fill="none" stroke={bodyBack} strokeWidth="6" strokeLinecap="round" strokeLinejoin="round">
+                            {isAnimated && (
+                                <animate
+                                    attributeName="points"
+                                    values="190,88 190,116 190,144; 196,126 172,126 190,144; 188,83 189,113 190,144; 190,88 190,116 190,144"
+                                    keyTimes="0;0.44;0.84;1"
+                                    dur={d}
+                                    repeatCount="indefinite"
+                                />
+                            )}
+                        </polyline>
+
+                        {/* RIGID BODY PIVOTING AROUND PLANTED TOES (46, 142) */}
+                        <g>
+                            {isAnimated && (
+                                <animateTransform
+                                    attributeName="transform"
+                                    type="rotate"
+                                    values="0 46 142; 15.5 46 142; -2.4 46 142; 0 46 142"
+                                    keyTimes="0;0.44;0.84;1"
+                                    dur={d}
+                                    repeatCount="indefinite"
+                                />
+                            )}
+                            {/* Sculpted Legs */}
+                            <path d="M 46 142 L 88 122 L 128 106" fill="none" stroke={bodyFront} strokeWidth="10.5" strokeLinecap="round" strokeLinejoin="round" />
+                            <g transform="translate(46, 142) rotate(-22)">{renderShoeSide(shoeFront, shoeSole)}</g>
+                            {/* Shorts */}
+                            <path d="M 106 108 L 130 98 L 135 112 L 111 122 Z" fill={shortsFront} />
+                            {/* Torso + Protracting Upper-Back Plus Dome */}
+                            <path d="M 126 106 Q 156 86 184 88" fill="none" stroke={bodyFront} strokeWidth="14.5" strokeLinecap="round">
+                                {isAnimated && (
+                                    <animate
+                                        attributeName="d"
+                                        values="M 126 106 Q 156 94 184 88; M 126 106 Q 156 98 184 90; M 126 106 Q 158 72 184 85; M 126 106 Q 156 94 184 88"
+                                        keyTimes="0;0.44;0.84;1"
+                                        dur={d}
+                                        repeatCount="indefinite"
+                                    />
+                                )}
+                            </path>
+                            {/* Outer Chest & Serratus Anterior Finger Stripes */}
+                            <ellipse cx="170" cy="96" rx="9" ry="5.5" fill={focusRed} opacity="0.88" />
+                            <g stroke={focusRed} strokeWidth="2.4" strokeLinecap="round">
+                                <line x1="154" y1="98" x2="162" y2="104" />
+                                <line x1="148" y1="101" x2="156" y2="107" />
+                                <line x1="142" y1="104" x2="150" y2="110" />
+                            </g>
+                            {renderHeadSide(198, 84, bodyFront, 1.02, 22)}
+                        </g>
+
+                        {/* FRONT ARTICULATED PRESSING ARM */}
+                        <polyline points="184,88 184,116 186,144" fill="none" stroke={exhaleColor} strokeWidth="7.4" strokeLinecap="round" strokeLinejoin="round">
+                            {isAnimated && (
+                                <animate
+                                    attributeName="points"
+                                    values="184,88 184,116 186,144; 193,128 166,126 186,144; 182,82 184,113 186,144; 184,88 184,116 186,144"
+                                    keyTimes="0;0.44;0.84;1"
+                                    dur={d}
+                                    repeatCount="indefinite"
+                                />
+                            )}
+                        </polyline>
+                        <line x1="181" y1="145" x2="196" y2="145" stroke={exhaleColor} strokeWidth="4.4" strokeLinecap="round" />
+
+                        {/* Top Plus Protraction Arrow */}
+                        <path d="M 156 64 L 156 44 M 151 50 L 156 43 L 161 50" fill="none" stroke={exhaleColor} strokeWidth="2" strokeLinecap="round" opacity={isAnimated ? 0 : 1}>
+                            {isAnimated && <animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.66;0.84;1" dur={d} repeatCount="indefinite" />}
+                        </path>
+                        <text x="96" y="48" fill={exhaleColor} fontSize="7.6" fontWeight="900">PUSH + EXTRA UPPER-BACK ROUND</text>
+                    </>
+                );
+            }
+
+            /* 8. SLOW SQUEEZE CROSS-BODY CLIMBERS */
+            case 'cross-climber': {
+                const d = sec(3.2);
+                return (
+                    <>
+                        {renderBreathHud(
+                            3.2,
+                            '0;0;1;0;0;1;0',
+                            '0;0.34;0.45;0.54;0.84;0.94;1',
+                            '1;1;0;1;1;0;1',
+                            '0;0.32;0.42;0.52;0.82;0.92;1',
+                            'INHALE (EXTEND BACK)',
+                            'EXHALE (1s KNEE SQUEEZE)'
+                        )}
+                        {renderFloor(148)}
+
+                        {/* FAR SUPPORT ARM */}
+                        <line x1="186" y1="86" x2="186" y2="144" stroke={bodyBack} strokeWidth="6" strokeLinecap="round" />
+
+                        {/* FAR LEG DRIVING (2nd Half of Cycle) */}
+                        <g transform="translate(116, 102)">
+                            <g>
+                                {isAnimated && (
+                                    <animateTransform
+                                        attributeName="transform"
+                                        type="rotate"
+                                        values="64; 64; -28; -28; 64"
+                                        keyTimes="0;0.50;0.74;0.86;1"
+                                        dur={d}
+                                        repeatCount="indefinite"
+                                    />
+                                )}
+                                <path d={limbPath(34, 6, 4, 1.3)} fill={bodyBack} />
+                                <g transform="translate(0, 34)">
+                                    <g>
+                                        {isAnimated && (
+                                            <animateTransform
+                                                attributeName="transform"
+                                                type="rotate"
+                                                values="-4; -4; 96; 96; -4"
+                                                keyTimes="0;0.50;0.74;0.86;1"
+                                                dur={d}
+                                                repeatCount="indefinite"
+                                            />
+                                        )}
+                                        <path d={limbPath(34, 4, 2.5, 1.3)} fill={bodyBack} />
+                                        <g transform="translate(0, 34) rotate(-60)">{renderShoeSide(bodyBack, bodyBack)}</g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+
+                        {/* LOW-HIP PLANK TORSO + SHORTS + GLOWING OBLIQUES */}
+                        <path d="M 114 102 L 182 84" stroke={bodyFront} strokeWidth="14.5" strokeLinecap="round" />
+                        <path d="M 106 96 L 130 90 L 134 105 L 110 111 Z" fill={shortsFront} />
+                        <ellipse cx="146" cy="96" rx="16" ry="6" fill={focusRed} transform="rotate(-15 146 96)">
+                            {isAnimated && <animate attributeName="opacity" values="0.35;1;0.35" dur={sec(1.6)} repeatCount="indefinite" />}
+                        </ellipse>
+                        {renderHeadSide(196, 80, bodyFront, 1.02, 18)}
+
+                        {/* NEAR LEG DRIVING SLOWLY TO OPPOSITE ELBOW (1st Half of Cycle, 1s Squeeze!) */}
+                        <g transform="translate(116, 102)">
+                            <g>
+                                {isAnimated && (
+                                    <animateTransform
+                                        attributeName="transform"
+                                        type="rotate"
+                                        values="64; -28; -28; 64; 64"
+                                        keyTimes="0;0.24;0.38;0.52;1"
+                                        dur={d}
+                                        repeatCount="indefinite"
+                                    />
+                                )}
+                                <path d={limbPath(34, 6.4, 4.2, 1.5)} fill={bodyFront} />
+                                <path d="M -6.8 0 L 6.8 0 L 5.8 15 L -6.2 15 Z" fill={shortsFront} />
+                                <g transform="translate(0, 34)">
+                                    <g>
+                                        {isAnimated && (
+                                            <animateTransform
+                                                attributeName="transform"
+                                                type="rotate"
+                                                values="-4; 96; 96; -4; -4"
+                                                keyTimes="0;0.24;0.38;0.52;1"
+                                                dur={d}
+                                                repeatCount="indefinite"
+                                            />
+                                        )}
+                                        <path d={limbPath(34, 4.2, 2.6, 1.5)} fill={exhaleColor} />
+                                        <g transform="translate(0, 34) rotate(-60)">{renderShoeSide(shoeFront, exhaleColor)}</g>
+                                    </g>
+                                    <circle cx="0" cy="0" r="2" fill={jointPin} />
+                                </g>
+                            </g>
+                        </g>
+
+                        {/* FRONT STACKED SUPPORT ARM */}
+                        <g transform="translate(180, 86)">
+                            <path d={limbPath(29, 4.5, 3.2, 1)} fill={bodyFront} />
+                            <g transform="translate(0, 29)">
+                                <path d={limbPath(29, 3.2, 2.2, 0.8)} fill={bodyFront} />
+                                <g transform="translate(0, 29) rotate(-88)">{renderHand(bodyFront)}</g>
+                            </g>
+                        </g>
+                        <text x="104" y="54" fill={colors.muted} fontSize="7.6" fontWeight="800">HIPS LOW • 1s SQUEEZE</text>
+                    </>
+                );
+            }
+
+            /* 9. HOLLOW-BODY HOLD (6-PACK SCULPTOR) */
+            case 'hollow-body': {
+                const d = sec(4.2);
+                return (
+                    <>
+                        {renderBreathHud(
+                            4.2,
+                            '1;1;0;0;1',
+                            '0;0.34;0.42;0.96;1',
+                            '0;0;1;1;0',
+                            '0;0.38;0.46;0.96;1',
+                            'SHORT NASAL INHALE',
+                            'LONG "SSS" EXHALE (RIBS DOWN)'
+                        )}
+                        {renderFloor(148)}
+
+                        {/* Subtle Banana-Hold Rocking around Glued Lower Back (126, 141) */}
+                        <g>
+                            {isAnimated && (
+                                <animateTransform attributeName="transform" type="rotate" values="-1.8 126 141; 1.8 126 141; -1.8 126 141" dur={d} repeatCount="indefinite" />
+                            )}
+
+                            {/* Far Overhead Arm & Far Hovering Leg */}
+                            <line x1="90" y1="129" x2="38" y2="108" stroke={bodyBack} strokeWidth="6" strokeLinecap="round" />
+                            <line x1="158" y1="134" x2="220" y2="114" stroke={bodyBack} strokeWidth="8" strokeLinecap="round" />
+
+                            {/* Curved Hollow Torso (Lower Back Glued at y=140, Shoulders Lifted!) */}
+                            <path d="M 86 126 Q 126 146 162 134" fill="none" stroke={bodyFront} strokeWidth="14.5" strokeLinecap="round" />
+                            {/* Athletic Shorts */}
+                            <path d="M 142 132 L 168 127 L 171 141 L 145 144 Z" fill={shortsFront} />
+
+                            {/* Segmented 6-Pack Rectus Abdominis Highlight */}
+                            <g fill={focusRed}>
+                                <rect x="108" y="128" width="9" height="6" rx="2.5" transform="rotate(9 112 131)" />
+                                <rect x="119" y="130" width="9" height="6" rx="2.5" transform="rotate(2 123 133)" />
+                                <rect x="130" y="130" width="9" height="6" rx="2.5" transform="rotate(-6 134 133)" />
+                                {isAnimated && <animate attributeName="opacity" values="0.45;1;0.45" dur={d} repeatCount="indefinite" />}
+                            </g>
+
+                            {/* Head with Tucked Chin */}
+                            {renderHeadSide(79, 122, bodyFront, 1.0, -54)}
+
+                            {/* Front Extended Overhead Arm */}
+                            <g transform="translate(88, 127) rotate(112)">
+                                <path d={limbPath(26, 4.2, 3, 0.9)} fill={bodyMid} />
+                                <g transform="translate(0, 26)">
+                                    <path d={limbPath(24, 3, 2, 0.7)} fill={exhaleColor} />
+                                    <g transform="translate(0, 24)">{renderHand(exhaleColor)}</g>
+                                </g>
+                            </g>
+
+                            {/* Front Zipped Straight Hovering Leg */}
+                            <g transform="translate(158, 134) rotate(-108)">
+                                <path d={limbPath(34, 6.4, 4.2, 1.5)} fill={bodyFront} />
+                                <g transform="translate(0, 34)">
+                                    <path d={limbPath(33, 4.2, 2.5, 1.5)} fill={exhaleColor} />
+                                    <g transform="translate(0, 33) rotate(128)">{renderShoeSide(shoeFront, exhaleColor)}</g>
+                                </g>
+                            </g>
+                        </g>
+
+                        {/* Lower Back Anchor Indicator */}
+                        <path d="M 126 155 L 126 146 M 122 150 L 126 145 L 130 150" fill="none" stroke={focusRed} strokeWidth="1.8" strokeLinecap="round" />
+                        <text x="130" y="64" textAnchor="middle" fill={exhaleColor} fontSize="7.8" fontWeight="900">
+                            LOWER BACK GLUED FLAT • SHOULDERS LIFTED
+                        </text>
+                    </>
+                );
+            }
+
+            /* 10. SLOW PELVIC-CURL REVERSE CRUNCH (LOWER ABS V-LINE) */
+            case 'reverse-crunch': {
+                const d = sec(4.2);
+                return (
+                    <>
+                        {renderBreathHud(
+                            4.2,
+                            '0;0;1;1;0',
+                            '0;0.42;0.48;0.96;1',
+                            '1;1;0;0;1',
+                            '0;0.38;0.44;0.96;1',
+                            'INHALE (3s SLOW UN-CURL ↓)',
+                            'EXHALE (CURL TAILBONE UP ↑)'
+                        )}
+                        {renderFloor(148)}
+
+                        {/* Head, Upper Back & Stabilizing Arms Flat on Mat */}
+                        {renderHeadSide(62, 135, bodyFront, 1.0, -78)}
+                        <line x1="74" y1="138" x2="124" y2="138" stroke={bodyFront} strokeWidth="14" strokeLinecap="round" />
+                        {/* Stabilizing Arm Flat on Floor */}
+                        <line x1="88" y1="142" x2="142" y2="142" stroke={bodyBack} strokeWidth="5.8" strokeLinecap="round" />
+
+                        {/* Curling Pelvis & Lower Abs Pivot Group around Mid-Back (120, 138) */}
+                        <g transform="translate(120, 138)">
+                            <g>
+                                {isAnimated && (
+                                    <animateTransform
+                                        attributeName="transform"
+                                        type="rotate"
+                                        values="0; -44; -44; 0"
+                                        keyTimes="0;0.38;0.52;1"
+                                        dur={d}
+                                        repeatCount="indefinite"
+                                    />
+                                )}
+                                {/* Pelvis + Shorts Segment */}
+                                <path d="M 0 -7 L 30 -7 L 32 7 L 0 7 Z" fill={shortsFront} />
+                                {/* Glowing Lower Abs V-Line */}
+                                <ellipse cx="14" cy="-6" rx="12" ry="5" fill={focusRed}>
+                                    {isAnimated && (
+                                        <animate attributeName="opacity" values="0.4;1;1;0.4" keyTimes="0;0.38;0.52;1" dur={d} repeatCount="indefinite" />
+                                    )}
+                                </ellipse>
+
+                                {/* Far 90° Bent Leg */}
+                                <g transform="translate(28, -2) rotate(-172)">
+                                    <path d={limbPath(34, 6, 4, 1.3)} fill={bodyBack} />
+                                    <g transform="translate(0, 34) rotate(88)">
+                                        <path d={limbPath(32, 4, 2.5, 1.3)} fill={bodyBack} />
+                                    </g>
+                                </g>
+
+                                {/* Near 90° Bent Leg (Zero Swing — Pure Pelvic Curl!) */}
+                                <g transform="translate(28, 0) rotate(-168)">
+                                    <path d={limbPath(35, 6.4, 4.2, 1.5)} fill={bodyFront} />
+                                    <g transform="translate(0, 35) rotate(88)">
+                                        <path d={limbPath(33, 4.2, 2.6, 1.5)} fill={exhaleColor} />
+                                        <g transform="translate(0, 33) rotate(102)">{renderShoeSide(shoeFront, exhaleColor)}</g>
+                                        <circle cx="0" cy="0" r="2" fill={jointPin} />
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+
+                        {/* Curl Arc Guide */}
+                        <path d="M 182 78 A 38 38 0 0 0 128 66" fill="none" stroke={exhaleColor} strokeWidth="1.8" strokeDasharray="3 2" />
+                        <polyline points="134,62 127,66 133,71" fill="none" stroke={exhaleColor} strokeWidth="1.8" strokeLinecap="round" />
+                        <text x="130" y="48" textAnchor="middle" fill={exhaleColor} fontSize="7.6" fontWeight="900">
+                            PEEL TAILBONE OFF FLOOR (LOWER ABS)
+                        </text>
+                    </>
+                );
+            }
+
+            /* 11. QUADRUPED STOMACH VACUUM (TINY WAIST CORSET) */
+            case 'stomach-vacuum': {
+                const d = sec(5.6);
+                return (
+                    <>
+                        {renderBreathHud(
+                            5.6,
+                            '1;0;0;1',
+                            '0;0.22;0.78;1',
+                            '0;1;1;0',
+                            '0;0.22;0.78;1',
+                            'INHALE & RELAX BELLY',
+                            '100% EXHALE → SUCK NAVEL UP'
+                        )}
+                        {renderFloor(148)}
+
+                        {/* FAR ARM & FAR KNEE-SHIN */}
+                        <line x1="186" y1="84" x2="186" y2="144" stroke={bodyBack} strokeWidth="6.4" strokeLinecap="round" />
+                        <path d="M 86 86 L 86 143 L 52 143" fill="none" stroke={bodyBack} strokeWidth="8.5" strokeLinecap="round" strokeLinejoin="round" />
+
+                        {/* NEUTRAL SPINE + RIBCAGE + SHORTS */}
+                        <path d="M 76 76 L 182 74" stroke={bodyFront} strokeWidth="10.5" strokeLinecap="round" />
+                        <path d="M 152 78 Q 178 80 182 96 L 154 98 Z" fill={bodyFront} />
+                        <path d="M 72 74 L 96 74 L 96 98 L 72 98 Z" fill={shortsFront} />
+                        {renderHeadSide(196, 77, bodyFront, 1.04, 52)}
+
+                        {/* DYNAMIC ABDOMINAL WALL (Drops Relaxed -> Deep Concave Vacuum Suction!) */}
+                        <path d="M 92 80 L 158 80 L 156 96 Q 125 81 94 96 Z" fill={focusRed} opacity="0.9">
+                            {isAnimated && (
+                                <animate
+                                    attributeName="d"
+                                    values="M 92 80 L 158 80 L 156 98 Q 125 120 94 98 Z; M 92 80 L 158 80 L 156 92 Q 125 79 94 92 Z; M 92 80 L 158 80 L 156 92 Q 125 79 94 92 Z; M 92 80 L 158 80 L 156 98 Q 125 120 94 98 Z"
+                                    keyTimes="0;0.24;0.76;1"
+                                    dur={d}
+                                    repeatCount="indefinite"
+                                />
+                            )}
+                        </path>
+
+                        {/* FRONT SUPPORT ARM */}
+                        <g transform="translate(178, 82)">
+                            <path d={limbPath(31, 4.6, 3.4, 1)} fill={bodyFront} />
+                            <g transform="translate(0, 31)">
+                                <path d={limbPath(30, 3.4, 2.3, 0.8)} fill={bodyFront} />
+                                <g transform="translate(0, 30) rotate(-88)">{renderHand(bodyFront)}</g>
+                            </g>
+                        </g>
+
+                        {/* FRONT THIGH + SHIN + TUCKED SHOE */}
+                        <g transform="translate(80, 86)">
+                            <path d={limbPath(54, 6.8, 4.6, 1.6)} fill={bodyFront} />
+                            <path d="M -7.2 0 L 7.2 0 L 6.2 18 L -6.5 18 Z" fill={shortsFront} />
+                            <g transform="translate(0, 54) rotate(90)">
+                                <path d={limbPath(34, 4.6, 2.8, 1.4)} fill={bodyFront} />
+                                <g transform="translate(0, 34) rotate(-90)">{renderShoeSide(shoeFront, shoeSole)}</g>
+                            </g>
+                        </g>
+
+                        {/* Upward Vacuum Suction Arrows */}
+                        <g stroke={exhaleColor} strokeWidth="2.2" fill="none" strokeLinecap="round">
+                            <line x1="117" y1="130" x2="117" y2="104" />
+                            <polyline points="112,110 117,103 122,110" />
+                            <line x1="135" y1="130" x2="135" y2="104" />
+                            <polyline points="130,110 135,103 140,110" />
+                            {isAnimated && (
+                                <animateTransform
+                                    attributeName="transform"
+                                    type="translate"
+                                    values="0,8; 0,-7; 0,-7; 0,8"
+                                    keyTimes="0;0.24;0.76;1"
+                                    dur={d}
+                                    repeatCount="indefinite"
+                                />
+                            )}
+                        </g>
+                        <text x="128" y="48" textAnchor="middle" fill={colors.muted} fontSize="7.6" fontWeight="800">
+                            HOLD EMPTY 20s • SPINE NEUTRAL
+                        </text>
+                    </>
+                );
+            }
+
+            /* 12. CHILD'S POSE LAT REACH + 4-4-4-4 BOX BREATHING */
+            case 'child-pose':
+            default: {
+                const d = sec(6.0);
+                return (
+                    <>
+                        {renderBreathHud(
+                            6.0,
+                            '1;1;0;0;1',
+                            '0;0.45;0.52;0.96;1',
+                            '0;0;1;1;0',
+                            '0;0.48;0.55;0.96;1',
+                            '4s INHALE (EXPAND BACK)',
+                            '4s EXHALE (SINK LATS ↓)'
+                        )}
+                        {renderFloor(148)}
+
+                        {/* Folded Shins & Hips Seated on Heels */}
+                        <path d="M 40 142 L 88 142 L 62 108" fill="none" stroke={bodyFront} strokeWidth="10.5" strokeLinecap="round" strokeLinejoin="round" />
+                        <ellipse cx="64" cy="112" rx="14" ry="11" fill={shortsFront} />
+
+                        {/* Breathing Folded Upper Back & Ribcage */}
+                        <path d="M 64 108 Q 108 88 148 122" fill="none" stroke={bodyFront} strokeWidth="15.5" strokeLinecap="round">
+                            {isAnimated && (
+                                <animate
+                                    attributeName="d"
+                                    values="M 64 108 Q 108 80 148 118; M 64 108 Q 108 96 148 126; M 64 108 Q 108 80 148 118"
+                                    dur={d}
+                                    repeatCount="indefinite"
+                                />
+                            )}
+                        </path>
+
+                        {/* Glowing Latissimus Dorsi Stretch */}
+                        <ellipse cx="126" cy="113" rx="18" ry="7" fill={focusRed} transform="rotate(14 126 113)">
+                            {isAnimated && <animate attributeName="opacity" values="0.38;0.96;0.38" dur={d} repeatCount="indefinite" />}
+                        </ellipse>
+
+                        {/* Resting Forehead on Mat */}
+                        <circle cx="158" cy="134" r="8.2" fill={bodyFront} />
+
+                        {/* Far & Near Stretched Arms Reaching Far Along Mat */}
+                        <line x1="142" y1="124" x2="218" y2="140" stroke={bodyBack} strokeWidth="6" strokeLinecap="round" />
+                        <line x1="140" y1="124" x2="214" y2="142" stroke={exhaleColor} strokeWidth="7" strokeLinecap="round">
+                            {isAnimated && <animate attributeName="x2" values="208;224;208" dur={d} repeatCount="indefinite" />}
+                        </line>
+                        <circle cx="216" cy="142" r="3.4" fill={exhaleColor}>
+                            {isAnimated && <animate attributeName="cx" values="210;226;210" dur={d} repeatCount="indefinite" />}
+                        </circle>
+
+                        {/* Armpit Sink Guide Arrow */}
+                        <path d="M 136 74 L 136 92 M 131 86 L 136 93 L 141 86" fill="none" stroke={exhaleColor} strokeWidth="2" strokeLinecap="round">
+                            {isAnimated && (
+                                <animateTransform attributeName="transform" type="translate" values="0,-4; 0,5; 0,-4" dur={d} repeatCount="indefinite" />
+                            )}
+                        </path>
+                        <text x="130" y="60" textAnchor="middle" fill={colors.muted} fontSize="7.6" fontWeight="800">
+                            BOX BREATH 4-4-4-4 • SINK ARMPITS TO MAT
+                        </text>
+                    </>
+                );
+            }
+        }
+    };
+
+    return (
+        <div
+            style={{
+                position: 'relative',
+                width: isLarge ? '100%' : 134,
+                height: isLarge ? 260 : 90,
+                backgroundColor: colors.card,
+                borderColor: colors.border,
+                borderWidth: 1,
+                borderStyle: 'solid',
+                borderRadius: isLarge ? 14 : 10,
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                overflow: 'hidden',
+                flexShrink: 0
+            }}
+        >
+            <svg
+                key={`${diagramKey}-${slowMode ? 'slow' : 'norm'}-${paused ? 'p' : 'r'}`}
+                viewBox="0 0 260 160"
+                style={{ width: '100%', height: '100%', display: 'block' }}
+                role="img"
+                aria-label={`${diagramKey} sculpted anatomical exercise animation`}
+            >
+                {isLarge && (
+                    <g stroke={gridColor} strokeWidth="0.7" opacity="0.7">
+                        <line x1="65" y1="24" x2="65" y2="148" />
+                        <line x1="130" y1="24" x2="130" y2="148" />
+                        <line x1="195" y1="24" x2="195" y2="148" />
+                        <line x1="14" y1="64" x2="246" y2="64" />
+                        <line x1="14" y1="106" x2="246" y2="106" />
+                    </g>
+                )}
+                {renderScene()}
+            </svg>
+
+            {isLarge && (
+                <>
+                    <div
+                        style={{
+                            position: 'absolute',
+                            bottom: 8,
+                            left: 10,
+                            display: 'flex',
+                            alignItems: 'center',
+                            gap: 5,
+                            padding: '3px 8px',
+                            borderRadius: 6,
+                            backgroundColor: colors.elevated,
+                            border: `1px solid ${colors.border}`,
+                            fontSize: 10,
+                            fontWeight: 800,
+                            color: colors.muted
+                        }}
+                        className="font-mono-num"
+                    >
+                        <span
+                            style={{
+                                width: 7,
+                                height: 7,
+                                borderRadius: '50%',
+                                backgroundColor: focusRed,
+                                display: 'inline-block'
+                            }}
+                        />
+                        <span>Target Muscle</span>
+                    </div>
+
+                    <div
+                        style={{
+                            position: 'absolute',
+                            bottom: 8,
+                            right: 8,
+                            display: 'flex',
+                            alignItems: 'center',
+                            gap: 6
+                        }}
+                    >
+                        <button
+                            type="button"
+                            onClick={() => setSlowMode((s) => !s)}
+                            style={{
+                                backgroundColor: slowMode ? colors.accent : colors.elevated,
+                                borderColor: slowMode ? colors.accentBorder : colors.border,
+                                color: slowMode ? colors.accentText : colors.text
+                            }}
+                            className="vt-btn vt-h-30 vt-px-2-5 vt-rounded-lg vt-border vt-text-10 vt-font-extrabold vt-uppercase font-mono-num"
+                        >
+                            {slowMode ? '0.6× Slow' : '1× Speed'}
+                        </button>
+
+                        <button
+                            type="button"
+                            onClick={() => setPaused((p) => !p)}
+                            style={{
+                                backgroundColor: colors.elevated,
+                                borderColor: colors.border,
+                                color: colors.text
+                            }}
+                            className="vt-btn vt-h-30 vt-px-2-5 vt-rounded-lg vt-border vt-text-10 vt-font-extrabold vt-uppercase vt-gap-1"
+                        >
+                            {paused ? <Play size={11} /> : <Pause size={11} />}
+                            <span>{paused ? 'Play' : 'Pause'}</span>
+                        </button>
+                    </div>
+                </>
+            )}
+        </div>
+    );
+}
 
 export function HomeCardioSection({
     colors,
@@ -12051,11 +13710,30 @@ export function HomeCardioSection({
     const [drillSecLeft, setDrillSecLeft] = useState(allDrills[0].durationSec);
     const [timerRunning, setTimerRunning] = useState(false);
     const [completedDrills, setCompletedDrills] = useState({});
+    const [openGuides, setOpenGuides] = useState({});
+    const [zoomDrill, setZoomDrill] = useState(null);
 
     const currentDrill = allDrills[activeDrillIdx] || allDrills[0];
     const todayStr = getLocalDateStr();
     const cardioLogs = appState.cardioLogs || [];
     const isCompletedToday = cardioLogs.some((log) => log.date === todayStr);
+
+    const last7DaysStrip = useMemo(() => {
+        const loggedDates = new Set(cardioLogs.map((l) => l.date));
+        return Array.from({ length: 7 }, (_, i) => {
+            const dStr = addDaysToDateStr(todayStr, -(6 - i));
+            const dt = new Date(`${dStr}T00:00:00`);
+            const shortDay = dt.toLocaleDateString('en-US', { weekday: 'short' });
+            return {
+                date: dStr,
+                shortDay,
+                done: loggedDates.has(dStr),
+                isToday: dStr === todayStr
+            };
+        });
+    }, [cardioLogs, todayStr]);
+
+    const doneLast7Count = last7DaysStrip.filter((d) => d.done).length;
 
     useEffect(() => {
         if (!timerRunning || drillSecLeft <= 0) return;
@@ -12068,20 +13746,31 @@ export function HomeCardioSection({
     useEffect(() => {
         if (!timerRunning || drillSecLeft > 0) return;
         setCompletedDrills((cd) => ({ ...cd, [currentDrill.id]: true }));
+        navigator.vibrate?.([160, 80, 160]);
         if (activeDrillIdx < allDrills.length - 1) {
             const nextIdx = activeDrillIdx + 1;
             setActiveDrillIdx(nextIdx);
             setDrillSecLeft(allDrills[nextIdx].durationSec);
+            if (showToast) {
+                showToast(`Done: ${currentDrill.name}! Next: ${allDrills[nextIdx].name}`);
+            }
         } else {
             setTimerRunning(false);
-            if (showToast) showToast('30-Min Home V-Taper Cardio Complete! Log your session below.');
+            if (showToast) {
+                showToast('30-Min Broad-Frame & Abs Cardio Complete! Tap "Complete & Save" below.');
+            }
         }
-    }, [timerRunning, drillSecLeft, activeDrillIdx, allDrills, currentDrill.id, showToast]);
+    }, [timerRunning, drillSecLeft, activeDrillIdx, allDrills, currentDrill, showToast]);
 
     const formatClock = (sec) => {
         const m = Math.floor(sec / 60);
         const s = sec % 60;
         return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    };
+
+    const formatMinLabel = (sec) => {
+        const mins = sec / 60;
+        return Number.isInteger(mins) ? `${mins} min` : `${mins.toFixed(1)} min`;
     };
 
     const handleSelectDrill = (idx) => {
@@ -12094,12 +13783,16 @@ export function HomeCardioSection({
         setCompletedDrills((prev) => ({ ...prev, [drillId]: !prev[drillId] }));
     };
 
+    const handleToggleGuide = (drillId) => {
+        setOpenGuides((prev) => ({ ...prev, [drillId]: !prev[drillId] }));
+    };
+
     const completedCount = Object.values(completedDrills).filter(Boolean).length;
     const progressPct = Math.round((completedCount / allDrills.length) * 100);
 
     const handleLogCardioSession = async () => {
         const payload = {
-            durationMin: 30,
+            durationMin: HOME_CARDIO_PROTOCOL.totalMinutes || 30,
             drillsCompleted: completedCount || allDrills.length,
             kcalBurned: HOME_CARDIO_PROTOCOL.estimatedKcalBurn
         };
@@ -12127,12 +13820,13 @@ export function HomeCardioSection({
         );
 
         if (showToast) {
-            showToast('Logged 30-Min Home V-Taper Cardio in PostgreSQL! Eat +200 kcal if bulking hard.');
+            showToast('Logged 30-Min V-Taper Abs & Cardio in PostgreSQL! Eat +220 kcal if bulking hard.');
         }
     };
 
     return (
         <section className="vt-cardio-section vt-stack-4">
+            {/* 1. HERO CARD + 7-DAY CONSISTENCY + ANIMATED GUIDED PLAYER */}
             <div
                 style={{ backgroundColor: colors.card, borderColor: colors.border }}
                 className="vt-card vt-p-card vt-cardio-hero"
@@ -12144,7 +13838,7 @@ export function HomeCardioSection({
                                 style={{ backgroundColor: colors.accent, color: colors.accentText }}
                                 className="vt-badge-accent"
                             >
-                                Zero Equipment • Home Protocol
+                                Broad Frame + 6-Pack Abs + Tiny Waist
                             </span>
                             <span
                                 style={{
@@ -12166,19 +13860,20 @@ export function HomeCardioSection({
                                 className="vt-meta-pill font-mono-num"
                             >
                                 <Flame size={14} />
-                                <span>Sessions Logged: {cardioLogs.length}</span>
+                                <span>Logged: {cardioLogs.length} sessions</span>
                             </span>
                         </div>
 
                         <h2 className="vt-hero-heading font-display">
-                            30-Min V-Taper Conditioning & Waist Vacuum Circuit
+                            30-Min V-Taper Conditioning, Broad Frame & Abs Circuit
                         </h2>
                         <p className="vt-text-xs" style={{ color: colors.muted }}>
-                            Designed for home execution without equipment: widens upper-back posture, builds serratus & lateral delt stamina, and tightens your waist via transverse abdominis vacuums.
+                            Zero-equipment home circuit for wide delts/upper-back, popping serratus, sculpted 6-pack abs aur tight waist — kisi bhi animated diagram par tap karke Zoom + 0.6× Slow-Mo mein form & breathing dekhein.
                         </p>
                     </div>
 
                     <button
+                        type="button"
                         onClick={handleLogCardioSession}
                         style={{
                             backgroundColor: isCompletedToday ? colors.accentSurface : colors.accent,
@@ -12192,68 +13887,176 @@ export function HomeCardioSection({
                     </button>
                 </div>
 
+                {/* Best Timing & 7-Day Cardio Strip */}
+                <div className="vt-grid-sm-2 vt-gap-2-5">
+                    <div
+                        style={{ backgroundColor: colors.elevated, borderColor: colors.border }}
+                        className="vt-p-3 vt-box-xl vt-stack-1"
+                    >
+                        <div
+                            className="vt-text-10 vt-font-extrabold vt-uppercase"
+                            style={{ color: isDark ? colors.accent : colors.text }}
+                        >
+                            Best Schedule (Lean Bulk + V-Taper)
+                        </div>
+                        <div className="vt-text-xs" style={{ color: colors.muted }}>
+                            <strong style={{ color: colors.text }}>Sunday (Active Recovery)</strong> ya haftey mein{' '}
+                            <strong style={{ color: colors.text }}>2–3×</strong> (gym se 4+ hrs alag).{' '}
+                            <strong style={{ color: colors.text }}>Stomach Vacuum</strong> hamesha khaali pet ya dinner se pehle karein.
+                        </div>
+                    </div>
+
+                    <div
+                        style={{ backgroundColor: colors.elevated, borderColor: colors.border }}
+                        className="vt-p-3 vt-box-xl vt-stack-2"
+                    >
+                        <div className="vt-between-center vt-text-10 font-mono-num">
+                            <span className="vt-font-extrabold vt-uppercase" style={{ color: colors.muted }}>
+                                Last 7 Days Cardio
+                            </span>
+                            <span style={{ color: isDark ? colors.accent : colors.text, fontWeight: 800 }}>
+                                {doneLast7Count} / 7 Days
+                            </span>
+                        </div>
+                        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(7, minmax(0, 1fr))', gap: 5 }}>
+                            {last7DaysStrip.map((d) => (
+                                <div
+                                    key={d.date}
+                                    style={{
+                                        backgroundColor: d.done ? colors.accent : colors.card,
+                                        color: d.done ? colors.accentText : colors.muted,
+                                        borderColor: d.isToday ? colors.accentBorder : colors.border,
+                                        borderWidth: 1,
+                                        borderStyle: 'solid',
+                                        borderRadius: 7,
+                                        padding: '5px 2px',
+                                        textAlign: 'center'
+                                    }}
+                                    className="font-mono-num vt-text-10 vt-font-extrabold"
+                                >
+                                    <div>{d.shortDay.slice(0, 2)}</div>
+                                    <div>{d.done ? '✓' : '·'}</div>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </div>
+
+                {/* Live Guided Timer Player + Animated Preview + Breathing Strip */}
                 <div
                     style={{
                         backgroundColor: colors.elevated,
                         borderColor: timerRunning ? colors.accentBorder : colors.border
                     }}
-                    className="vt-cardio-player"
+                    className="vt-p-3-5 vt-box-xl vt-stack-3"
                 >
-                    <div className="vt-cardio-player-left">
-                        <div
-                            style={{ backgroundColor: colors.accent, color: colors.accentText }}
-                            className="vt-cardio-clock font-display tabular-nums"
-                        >
-                            {formatClock(drillSecLeft)}
-                        </div>
-                        <div style={{ minWidth: 0 }}>
+                    <div className="vt-cardio-player" style={{ padding: 0, border: 'none', backgroundColor: 'transparent' }}>
+                        <div className="vt-cardio-player-left">
                             <div
-                                className="vt-text-10 vt-font-extrabold vt-uppercase font-mono-num"
-                                style={{ color: isDark ? colors.accent : colors.text }}
+                                onClick={() => setZoomDrill(currentDrill)}
+                                className="vt-cursor-pointer"
+                                title="Tap to zoom animated posture"
                             >
-                                Drill {activeDrillIdx + 1} of {allDrills.length} • {currentDrill.target}
+                                <CardioDrillDiagram
+                                    diagramKey={currentDrill.diagramKey}
+                                    colors={colors}
+                                    isDark={isDark}
+                                />
                             </div>
-                            <div className="vt-cardio-active-name">{currentDrill.name}</div>
-                            <div className="vt-text-11" style={{ color: colors.muted }}>
-                                {currentDrill.cue}
+                            <div style={{ minWidth: 0 }}>
+                                <div className="vt-row-wrap vt-gap-1-5">
+                                    <span
+                                        style={{ backgroundColor: colors.accent, color: colors.accentText }}
+                                        className="vt-badge-xs font-mono-num vt-text-xs vt-font-extrabold"
+                                    >
+                                        {formatClock(drillSecLeft)}
+                                    </span>
+                                    <span
+                                        className="vt-text-10 vt-font-extrabold vt-uppercase font-mono-num"
+                                        style={{ color: isDark ? colors.accent : colors.text }}
+                                    >
+                                        Drill {activeDrillIdx + 1}/{allDrills.length} • {currentDrill.target}
+                                    </span>
+                                </div>
+                                <div className="vt-cardio-active-name" style={{ marginTop: 4 }}>
+                                    {currentDrill.name}
+                                </div>
+                                <div className="vt-text-11" style={{ color: colors.muted }}>
+                                    {currentDrill.cue}
+                                </div>
                             </div>
+                        </div>
+
+                        <div className="vt-cardio-player-controls">
+                            <button
+                                type="button"
+                                onClick={() => setDrillSecLeft((s) => Math.max(10, s - 10))}
+                                style={{ backgroundColor: colors.card, borderColor: colors.border, color: colors.text }}
+                                className="vt-btn vt-h-38 vt-px-2-5 vt-rounded-lg vt-border vt-text-11 vt-font-extrabold font-mono-num"
+                            >
+                                -10s
+                            </button>
+                            <button
+                                type="button"
+                                onClick={() => setDrillSecLeft((s) => s + 10)}
+                                style={{ backgroundColor: colors.card, borderColor: colors.border, color: colors.text }}
+                                className="vt-btn vt-h-38 vt-px-2-5 vt-rounded-lg vt-border vt-text-11 vt-font-extrabold font-mono-num"
+                            >
+                                +10s
+                            </button>
+                            <button
+                                type="button"
+                                onClick={() => setTimerRunning((prev) => !prev)}
+                                style={{
+                                    backgroundColor: colors.accent,
+                                    color: colors.accentText,
+                                    borderColor: colors.accentBorder
+                                }}
+                                className="vt-cardio-ctrl-btn"
+                            >
+                                {timerRunning ? <Pause size={16} /> : <Play size={16} />}
+                                <span>{timerRunning ? 'Pause' : 'Start Drill'}</span>
+                            </button>
+                            <button
+                                type="button"
+                                onClick={() => {
+                                    setTimerRunning(false);
+                                    setDrillSecLeft(currentDrill.durationSec);
+                                }}
+                                aria-label="Reset current drill timer"
+                                style={{ backgroundColor: colors.card, borderColor: colors.border, color: colors.text }}
+                                className="vt-icon-btn-44"
+                            >
+                                <RotateCcw size={16} />
+                            </button>
+                            <button
+                                type="button"
+                                onClick={() => handleSelectDrill((activeDrillIdx + 1) % allDrills.length)}
+                                aria-label="Next drill"
+                                style={{ backgroundColor: colors.card, borderColor: colors.border, color: colors.text }}
+                                className="vt-icon-btn-44"
+                            >
+                                <SkipForward size={16} />
+                            </button>
                         </div>
                     </div>
 
-                    <div className="vt-cardio-player-controls">
-                        <button
-                            onClick={() => setTimerRunning((prev) => !prev)}
-                            style={{
-                                backgroundColor: colors.accent,
-                                color: colors.accentText,
-                                borderColor: colors.accentBorder
-                            }}
-                            className="vt-cardio-ctrl-btn"
+                    {currentDrill.breathing && (
+                        <div
+                            style={{ backgroundColor: colors.card, borderColor: colors.accentBorder }}
+                            className="vt-p-2-5 vt-box-xl vt-between-center vt-flex-wrap vt-gap-2 vt-text-xs"
                         >
-                            {timerRunning ? <Pause size={16} /> : <Play size={16} />}
-                            <span>{timerRunning ? 'Pause' : 'Start Drill'}</span>
-                        </button>
-
-                        <button
-                            onClick={() => setDrillSecLeft(currentDrill.durationSec)}
-                            aria-label="Reset current drill timer"
-                            style={{ backgroundColor: colors.card, borderColor: colors.border, color: colors.text }}
-                            className="vt-icon-btn-44"
-                        >
-                            <RotateCcw size={16} />
-                        </button>
-
-                        <button
-                            onClick={() => handleSelectDrill((activeDrillIdx + 1) % allDrills.length)}
-                            aria-label="Next drill"
-                            style={{ backgroundColor: colors.card, borderColor: colors.border, color: colors.text }}
-                            className="vt-icon-btn-44"
-                        >
-                            <SkipForward size={16} />
-                        </button>
-                    </div>
+                            <span style={{ color: isDark ? colors.accent : colors.text, fontWeight: 800 }}>
+                                SAAS RULE:
+                            </span>
+                            <span style={{ color: colors.text, fontWeight: 600 }}>
+                                {currentDrill.breathing.pattern}
+                            </span>
+                        </div>
+                    )}
                 </div>
 
+                {/* Progress Bar */}
                 <div className="vt-stack-1">
                     <div className="vt-between-center vt-text-11 font-mono-num" style={{ color: colors.muted }}>
                         <span>Circuit Progress: {completedCount} / {allDrills.length} drills checked</span>
@@ -12268,7 +14071,8 @@ export function HomeCardioSection({
                 </div>
             </div>
 
-            <div className="vt-cardio-phases-grid">
+            {/* 2. ALL 4 PHASES (12 DRILLS) */}
+            <div className="vt-stack-4">
                 {HOME_CARDIO_PROTOCOL.phases.map((phase) => (
                     <div
                         key={phase.id}
@@ -12299,11 +14103,12 @@ export function HomeCardioSection({
                             </span>
                         </div>
 
-                        <div className="vt-stack-2">
+                        <div className="vt-stack-3">
                             {phase.drills.map((drill) => {
                                 const globalIdx = allDrills.findIndex((d) => d.id === drill.id);
                                 const isCurrent = globalIdx === activeDrillIdx;
                                 const isDone = Boolean(completedDrills[drill.id]);
+                                const guideOpen = Boolean(openGuides[drill.id]);
 
                                 return (
                                     <div
@@ -12312,45 +14117,222 @@ export function HomeCardioSection({
                                             backgroundColor: isDone ? colors.accentSurface : colors.elevated,
                                             borderColor: isDone || isCurrent ? colors.accentBorder : colors.border
                                         }}
-                                        className="vt-cardio-drill-row"
+                                        className="vt-p-3-5 vt-box-xl vt-stack-3"
                                     >
-                                        <div
-                                            onClick={() => handleSelectDrill(globalIdx)}
-                                            className="vt-cardio-drill-main vt-cursor-pointer"
-                                        >
-                                            <div className="vt-row-wrap vt-gap-1-5">
-                                                <span className="vt-font-extrabold vt-text-sm">{drill.name}</span>
-                                                <span
-                                                    style={{
-                                                        backgroundColor: colors.card,
-                                                        borderColor: colors.border,
-                                                        color: isDark ? colors.accent : colors.text
-                                                    }}
-                                                    className="vt-badge-xs vt-border vt-text-10 vt-font-extrabold vt-uppercase"
+                                        <div className="vt-between-start vt-flex-wrap vt-gap-3">
+                                            <div className="vt-flex vt-items-start vt-gap-3 vt-flex-1" style={{ minWidth: 230 }}>
+                                                <button
+                                                    type="button"
+                                                    onClick={() => setZoomDrill(drill)}
+                                                    aria-label={`Zoom animation for ${drill.name}`}
+                                                    style={{ padding: 0, border: 'none', background: 'transparent', cursor: 'pointer' }}
                                                 >
-                                                    {drill.target}
-                                                </span>
+                                                    <CardioDrillDiagram
+                                                        diagramKey={drill.diagramKey}
+                                                        colors={colors}
+                                                        isDark={isDark}
+                                                    />
+                                                </button>
+
+                                                <div className="vt-stack-1 vt-flex-1" style={{ minWidth: 0 }}>
+                                                    <div className="vt-row-wrap vt-gap-1-5">
+                                                        <span className="vt-font-extrabold vt-text-sm">
+                                                            {globalIdx + 1}. {drill.name}
+                                                        </span>
+                                                        <span
+                                                            style={{
+                                                                backgroundColor: colors.card,
+                                                                borderColor: colors.border,
+                                                                color: isDark ? colors.accent : colors.text
+                                                            }}
+                                                            className="vt-badge-xs vt-border vt-text-10 vt-font-extrabold vt-uppercase"
+                                                        >
+                                                            {drill.target}
+                                                        </span>
+                                                    </div>
+
+                                                    <div className="vt-text-11 font-mono-num" style={{ color: colors.muted }}>
+                                                        {drill.repsLabel} ({formatMinLabel(drill.durationSec)})
+                                                    </div>
+
+                                                    {drill.breathing && (
+                                                        <div
+                                                            className="vt-text-11"
+                                                            style={{ color: isDark ? colors.accent : colors.text, fontWeight: 700 }}
+                                                        >
+                                                            Saas: {drill.breathing.pattern}
+                                                        </div>
+                                                    )}
+                                                </div>
                                             </div>
-                                            <div className="vt-text-11 font-mono-num" style={{ color: colors.muted }}>
-                                                {drill.repsLabel} ({Math.round(drill.durationSec / 60)}m)
+
+                                            <div className="vt-flex vt-items-center vt-gap-1-5 vt-shrink-0">
+                                                <button
+                                                    type="button"
+                                                    onClick={() => handleSelectDrill(globalIdx)}
+                                                    style={{
+                                                        backgroundColor: isCurrent ? colors.accent : colors.card,
+                                                        color: isCurrent ? colors.accentText : colors.text,
+                                                        borderColor: isCurrent ? colors.accentBorder : colors.border
+                                                    }}
+                                                    className="vt-btn vt-h-38 vt-px-2-5 vt-rounded-lg vt-border vt-text-11 vt-font-extrabold vt-uppercase vt-gap-1"
+                                                >
+                                                    <Play size={12} />
+                                                    <span>{isCurrent ? 'Active' : 'Timer'}</span>
+                                                </button>
+
+                                                <button
+                                                    type="button"
+                                                    onClick={() => handleToggleDrillDone(drill.id)}
+                                                    aria-label={`Mark ${drill.name} done`}
+                                                    style={{
+                                                        backgroundColor: isDone ? colors.accent : colors.card,
+                                                        color: isDone ? colors.accentText : colors.muted,
+                                                        borderColor: isDone ? colors.accentBorder : colors.border
+                                                    }}
+                                                    className="vt-btn vt-sq-44 vt-box-xl vt-shrink-0"
+                                                >
+                                                    <Check size={18} strokeWidth={2.5} />
+                                                </button>
                                             </div>
-                                            <p className="vt-text-xs" style={{ color: colors.muted }}>
-                                                <strong style={{ color: colors.text }}>Cue:</strong> {drill.cue}
-                                            </p>
                                         </div>
 
-                                        <button
-                                            onClick={() => handleToggleDrillDone(drill.id)}
-                                            aria-label={`Mark ${drill.name} done`}
-                                            style={{
-                                                backgroundColor: isDone ? colors.accent : colors.card,
-                                                color: isDone ? colors.accentText : colors.muted,
-                                                borderColor: isDone ? colors.accentBorder : colors.border
-                                            }}
-                                            className="vt-btn vt-sq-44 vt-box-xl vt-shrink-0"
-                                        >
-                                            <Check size={18} strokeWidth={2.5} />
-                                        </button>
+                                        {/* Collapsible Steps + Breathing + Feel Guide */}
+                                        <div>
+                                            <div className="vt-guide-action-row">
+                                                <button
+                                                    type="button"
+                                                    onClick={() => handleToggleGuide(drill.id)}
+                                                    style={{
+                                                        backgroundColor: colors.card,
+                                                        borderColor: guideOpen ? colors.accentBorder : colors.border,
+                                                        color: colors.text
+                                                    }}
+                                                    className="vt-guide-toggle-btn"
+                                                >
+                                                    <span className="vt-flex vt-items-center vt-gap-1-5">
+                                                        <Info size={14} style={{ color: isDark ? colors.accent : colors.text }} />
+                                                        <span>
+                                                            {guideOpen
+                                                                ? 'Hide Kaise Karein & Saas Guide'
+                                                                : 'Kaise Karein (Steps) + Saas Kab Leni / Chodni Hai'}
+                                                        </span>
+                                                    </span>
+                                                    <ChevronRight size={15} className={guideOpen ? 'vt-chevron-open' : 'vt-chevron'} />
+                                                </button>
+
+                                                <button
+                                                    type="button"
+                                                    onClick={() => setZoomDrill(drill)}
+                                                    style={{
+                                                        backgroundColor: colors.card,
+                                                        borderColor: colors.accentBorder,
+                                                        color: isDark ? colors.accent : colors.text
+                                                    }}
+                                                    className="vt-btn vt-h-40 vt-px-3 vt-box-xl vt-text-11 vt-font-extrabold vt-uppercase vt-gap-1 vt-nowrap vt-shrink-0"
+                                                >
+                                                    <Sparkles size={13} />
+                                                    <span>Zoom Demo</span>
+                                                </button>
+                                            </div>
+
+                                            {guideOpen && (
+                                                <div className="vt-stack-2-5 vt-mt-2-5">
+                                                    <div
+                                                        style={{ backgroundColor: colors.card, borderColor: colors.border }}
+                                                        className="vt-p-3 vt-box-xl vt-stack-1-5"
+                                                    >
+                                                        <div
+                                                            className="vt-text-10 vt-font-extrabold vt-uppercase"
+                                                            style={{ color: isDark ? colors.accent : colors.text }}
+                                                        >
+                                                            1. Kaise Karein (Exact Steps)
+                                                        </div>
+                                                        <ol
+                                                            style={{
+                                                                margin: 0,
+                                                                paddingLeft: '1.1rem',
+                                                                display: 'flex',
+                                                                flexDirection: 'column',
+                                                                gap: 5
+                                                            }}
+                                                            className="vt-text-xs"
+                                                        >
+                                                            {(drill.steps || []).map((st, idx) => (
+                                                                <li key={idx} style={{ color: colors.text }}>
+                                                                    {st}
+                                                                </li>
+                                                            ))}
+                                                        </ol>
+                                                    </div>
+
+                                                    {drill.breathing && (
+                                                        <div className="vt-grid-sm-2 vt-gap-2">
+                                                            <div
+                                                                style={{ backgroundColor: colors.card, borderColor: '#0059FF' }}
+                                                                className="vt-p-3 vt-box-xl vt-stack-1"
+                                                            >
+                                                                <div className="vt-text-10 vt-font-extrabold vt-uppercase" style={{ color: '#0059FF' }}>
+                                                                    Inhale (Saas Kab Leni Hai — Naak Se)
+                                                                </div>
+                                                                <p className="vt-text-xs" style={{ color: colors.text }}>
+                                                                    {drill.breathing.inhale}
+                                                                </p>
+                                                            </div>
+
+                                                            <div
+                                                                style={{ backgroundColor: colors.card, borderColor: colors.accentBorder }}
+                                                                className="vt-p-3 vt-box-xl vt-stack-1"
+                                                            >
+                                                                <div
+                                                                    className="vt-text-10 vt-font-extrabold vt-uppercase"
+                                                                    style={{ color: isDark ? colors.accent : colors.text }}
+                                                                >
+                                                                    Exhale (Saas Kab Chodni Hai — Muh Se)
+                                                                </div>
+                                                                <p className="vt-text-xs" style={{ color: colors.text }}>
+                                                                    {drill.breathing.exhale}
+                                                                </p>
+                                                            </div>
+                                                        </div>
+                                                    )}
+
+                                                    <div className="vt-grid-sm-2 vt-gap-2">
+                                                        <div
+                                                            style={{ backgroundColor: colors.card, borderColor: colors.success }}
+                                                            className="vt-p-3 vt-box-xl vt-stack-1"
+                                                        >
+                                                            <div
+                                                                className="vt-text-10 vt-font-extrabold vt-uppercase vt-flex vt-items-center vt-gap-1"
+                                                                style={{ color: colors.success }}
+                                                            >
+                                                                <CheckCircle2 size={13} />
+                                                                <span>Sahi Feel</span>
+                                                            </div>
+                                                            <p className="vt-text-xs" style={{ color: colors.text }}>
+                                                                {drill.feelRight}
+                                                            </p>
+                                                        </div>
+
+                                                        <div
+                                                            style={{ backgroundColor: colors.card, borderColor: colors.warning }}
+                                                            className="vt-p-3 vt-box-xl vt-stack-1"
+                                                        >
+                                                            <div
+                                                                className="vt-text-10 vt-font-extrabold vt-uppercase vt-flex vt-items-center vt-gap-1"
+                                                                style={{ color: colors.warning }}
+                                                            >
+                                                                <AlertTriangle size={13} />
+                                                                <span>Avoid Mistake</span>
+                                                            </div>
+                                                            <p className="vt-text-xs" style={{ color: colors.muted }}>
+                                                                {drill.mistake}
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            )}
+                                        </div>
                                     </div>
                                 );
                             })}
@@ -12359,6 +14341,35 @@ export function HomeCardioSection({
                 ))}
             </div>
 
+            {/* 3. BOTTOM COMPLETE & SAVE BAR */}
+            <div
+                style={{ backgroundColor: colors.card, borderColor: colors.accentBorder }}
+                className="vt-card-b2 vt-p-4 vt-resp-row-md vt-tabular"
+            >
+                <div className="vt-stack-0-5">
+                    <div className="vt-text-xs vt-font-extrabold vt-uppercase">
+                        {completedCount} / {allDrills.length} Drills Done • ~{HOME_CARDIO_PROTOCOL.estimatedKcalBurn} kcal
+                    </div>
+                    <div className="vt-text-xs" style={{ color: colors.muted }}>
+                        Session complete hone par tap karke PostgreSQL mein save karo (Sunday Walk bhi automatic mark ho jayega).
+                    </div>
+                </div>
+                <button
+                    type="button"
+                    onClick={handleLogCardioSession}
+                    style={{
+                        backgroundColor: isCompletedToday ? colors.accentSurface : colors.accent,
+                        color: isCompletedToday ? colors.text : colors.accentText,
+                        borderColor: colors.accentBorder
+                    }}
+                    className="vt-finish-btn vt-shrink-0"
+                >
+                    <Check size={16} strokeWidth={2.5} />
+                    <span>{isCompletedToday ? 'Saved Today ✓' : 'Complete & Save 30m'}</span>
+                </button>
+            </div>
+
+            {/* 4. LEAN-BULK CARDIO RULE */}
             <div
                 style={{ backgroundColor: colors.card, borderColor: colors.border }}
                 className="vt-card vt-p-4 vt-flex vt-items-start vt-gap-3"
@@ -12369,11 +14380,88 @@ export function HomeCardioSection({
                     style={{ color: isDark ? colors.accent : colors.text }}
                 />
                 <div className="vt-text-xs" style={{ color: colors.muted }}>
-                    <strong style={{ color: colors.text }}>Lean-Bulk Cardio Rule:</strong> Perform this 30-min circuit on{' '}
-                    <strong style={{ color: colors.text }}>Sunday (Active Recovery)</strong> or 2–3×/week separated by at least 4 hours from lifting. Since it burns ~210 kcal, tap{' '}
-                    <strong style={{ color: colors.text }}>+1 Medium Banana + 250 ml Milk (+257 kcal)</strong> in the Nutrition tab on cardio days so your muscle-gain surplus stays intact.
+                    <strong style={{ color: colors.text }}>Lean-Bulk Cardio Rule:</strong> Yeh 30-min circuit{' '}
+                    <strong style={{ color: colors.text }}>Sunday (Active Recovery)</strong> ya haftey mein 2–3× lifting se 4+ ghante alag karein. Kyunki yeh ~{HOME_CARDIO_PROTOCOL.estimatedKcalBurn} kcal burn karta hai, cardio wale din Nutrition tab mein{' '}
+                    <strong style={{ color: colors.text }}>+1 Medium Banana + 250 ml Milk (+257 kcal)</strong> add kar lena taaki muscle-gain surplus bana rahe.
                 </div>
             </div>
+
+            {/* 5. FULL-SCREEN ANIMATED DEMO MODAL (WITH 0.6× SLOW-MO & PAUSE) */}
+            {zoomDrill && (
+                <div
+                    style={{ backgroundColor: 'rgba(0, 0, 0, 0.88)' }}
+                    className="vt-modal-overlay"
+                    onClick={() => setZoomDrill(null)}
+                >
+                    <div
+                        style={{ backgroundColor: colors.card, borderColor: colors.accentBorder, maxWidth: 520 }}
+                        className="vt-modal-card"
+                        onClick={(e) => e.stopPropagation()}
+                    >
+                        <div className="vt-flex-start-between">
+                            <div>
+                                <span
+                                    style={{ backgroundColor: colors.accent, color: colors.accentText }}
+                                    className="vt-badge-xs vt-text-10 vt-font-extrabold vt-uppercase"
+                                >
+                                    {zoomDrill.target}
+                                </span>
+                                <h3 className="font-display vt-text-2xl vt-font-black vt-uppercase vt-mt-1">
+                                    {zoomDrill.name}
+                                </h3>
+                            </div>
+                            <button
+                                type="button"
+                                onClick={() => setZoomDrill(null)}
+                                aria-label="Close animated demo modal"
+                                style={{ backgroundColor: colors.elevated, borderColor: colors.border, color: colors.text }}
+                                className="vt-icon-btn-44"
+                            >
+                                <X size={18} />
+                            </button>
+                        </div>
+
+                        <CardioDrillDiagram
+                            diagramKey={zoomDrill.diagramKey}
+                            colors={colors}
+                            isDark={isDark}
+                            size="modal"
+                        />
+
+                        {zoomDrill.breathing && (
+                            <div
+                                style={{ backgroundColor: colors.elevated, borderColor: colors.accentBorder }}
+                                className="vt-p-3 vt-box-xl vt-stack-1-5 vt-text-xs"
+                            >
+                                <div style={{ color: isDark ? colors.accent : colors.text, fontWeight: 800 }}>
+                                    SAAS RULE: {zoomDrill.breathing.pattern}
+                                </div>
+                                <div>
+                                    <strong style={{ color: '#0059FF' }}>Inhale:</strong> {zoomDrill.breathing.inhale}
+                                </div>
+                                <div>
+                                    <strong style={{ color: isDark ? colors.accent : colors.text }}>Exhale:</strong>{' '}
+                                    {zoomDrill.breathing.exhale}
+                                </div>
+                            </div>
+                        )}
+
+                        <div
+                            style={{ backgroundColor: colors.elevated, borderColor: colors.border }}
+                            className="vt-p-3 vt-box-xl vt-stack-1 vt-text-xs"
+                        >
+                            <div className="vt-font-extrabold vt-uppercase" style={{ color: colors.muted }}>
+                                Steps:
+                            </div>
+                            {(zoomDrill.steps || []).map((st, idx) => (
+                                <div key={idx}>
+                                    <strong>{idx + 1}.</strong> {st}
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </div>
+            )}
         </section>
     );
 }
